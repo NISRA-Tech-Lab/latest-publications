@@ -1,6 +1,6 @@
 {
     "name": "nisra release calendar",
-    "modified": "2026-11-11T22:53:07Z",
+    "modified": "2026-11-12T09:08:36Z",
     "entries": [
         {
             "id": "monthly-marriages-northern-ireland-october-2026",
@@ -1389,6 +1389,17 @@
             "status": "confirmed"
         },
         {
+            "id": "programme-for-government-pfg-indicators-trust-in-the-media-and-trust-in-the-ni-assembly-autumn-2025",
+            "title": "Programme for Government (PfG) Indicators: Trust in the media and Trust in the NI Assembly, Autumn 2025",
+            "summary": "Findings on Trust in the media and Trust in the NI Assembly broken down by equality (section 75), urban-rural, deprivation and geographical population subgroups.",
+            "release_date": "2026-11-26T09:30:00Z",
+            "display_date": "26 November 2026 9:30am (confirmed)",
+            "updated": "2026-11-12T08:17:33Z",
+            "org": "NISRA",
+            "type": "OS",
+            "status": "confirmed"
+        },
+        {
             "id": "results-from-the-northern-ireland-annual-business-inquiry-2025",
             "title": "Results from the Northern Ireland Annual Business Inquiry 2025",
             "summary": "The NIABI is a key resource for measuring the size, performance and structure of the Northern Ireland business economy.",
@@ -1408,17 +1419,6 @@
             "updated": "2026-10-29T13:10:22Z",
             "org": "NISRA",
             "type": "AOS",
-            "status": "confirmed"
-        },
-        {
-            "id": "programme-for-government-pfg-indicators-trust-in-the-media-and-trust-in-the-ni-assembly-autumn-2025",
-            "title": "Programme for Government (PfG) Indicators: Trust in the media and Trust in the NI Assembly, Autumn 2025",
-            "summary": "Findings on Trust in the media and Trust in the NI Assembly broken down by equality (section 75), urban-rural, deprivation and geographical population subgroups.",
-            "release_date": "2026-11-26T09:30:00Z",
-            "display_date": "26 November 2026 9:30am (confirmed)",
-            "updated": "2026-10-28T10:10:54Z",
-            "org": "NISRA",
-            "type": "OS",
             "status": "confirmed"
         },
         {
