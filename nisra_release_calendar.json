@@ -1,6 +1,6 @@
 {
     "name": "nisra release calendar",
-    "modified": "2026-12-02T09:38:43Z",
+    "modified": "2026-12-02T14:01:12Z",
     "entries": [
         {
             "id": "northern-ireland-road-network-and-condition-statistics-2025-26",
@@ -1576,6 +1576,28 @@
             "status": "confirmed"
         },
         {
+            "id": "shoplifting-assault-on-police-and-anti-social-behaviour-in-northern-ireland-1-december-2026-to-2-january-2027",
+            "title": "Shoplifting, Assault on Police and Anti-Social Behaviour in Northern Ireland, 1 December 2026 to 2 January 2027",
+            "summary": "Selected police recorded crime and anti-social behaviour statistics relating to Op Season’s Greetings.",
+            "release_date": "2027-01-08T09:30:00Z",
+            "display_date": "8 January 2027 9:30am (confirmed)",
+            "updated": "2026-12-02T13:31:38Z",
+            "org": "PSNI",
+            "type": "OS",
+            "status": "confirmed"
+        },
+        {
+            "id": "domestic-abuse-calls-for-service-received-by-police-in-northern-ireland-christmas-and-new-year-period-ending-2-january-2027",
+            "title": "Domestic Abuse Calls For Service Received by Police in Northern Ireland, Christmas and New Year period ending 2 January 2027",
+            "summary": "Calls relating to domestic abuse received by PSNI during Christmas and New Year.",
+            "release_date": "2027-01-08T09:30:00Z",
+            "display_date": "8 January 2027 9:30am (confirmed)",
+            "updated": "2026-12-02T13:20:30Z",
+            "org": "PSNI",
+            "type": "OS",
+            "status": "confirmed"
+        },
+        {
             "id": "deaths-registered-in-northern-ireland-week-ending-1-january-2027",
             "title": "Deaths Registered in Northern Ireland - Week ending 1 January 2027",
             "summary": "Tables showing deaths registered in Northern Ireland in the last weeks of 2026, up to and including 1 January 2027.",
@@ -1637,6 +1659,17 @@
             "release_date": "2027-01-11T09:30:00Z",
             "display_date": "11 January 2027 9:30am (confirmed)",
             "updated": "2026-10-08T15:23:23Z",
+            "org": "NISRA",
+            "type": "AOS",
+            "status": "confirmed"
+        },
+        {
+            "id": "monthly-occupancy-statistics-november-2026",
+            "title": "Monthly Occupancy Statistics, November 2026",
+            "summary": "The Hotel Occupancy Survey is an Accredited Official Statistics however the Small Service Accommodation Occupancy report is an Official Statistic.",
+            "release_date": "2027-01-14T09:30:00Z",
+            "display_date": "14 January 2027 9:30am (confirmed)",
+            "updated": "2026-12-02T13:10:35Z",
             "org": "NISRA",
             "type": "AOS",
             "status": "confirmed"
@@ -1715,6 +1748,39 @@
             "display_date": "22 January 2027 9:30am (confirmed)",
             "updated": "2026-10-12T15:01:19Z",
             "org": "NISRA",
+            "type": "AOS",
+            "status": "confirmed"
+        },
+        {
+            "id": "police-recorded-crime-in-northern-ireland-period-ending-31-december-2026",
+            "title": "•\tPolice recorded crime in Northern Ireland, period ending 31 December 2026",
+            "summary": "Monthly update of PSNI recorded crime statistics.",
+            "release_date": "2027-01-28T09:30:00Z",
+            "display_date": "28 January 2027 9:30am (confirmed)",
+            "updated": "2026-12-02T14:00:52Z",
+            "org": "PSNI",
+            "type": "AOS",
+            "status": "confirmed"
+        },
+        {
+            "id": "anti-social-behaviour-incidents-in-northern-ireland-period-ending-31-december-2026",
+            "title": "Anti-social behaviour incidents in Northern Ireland, period ending 31 December 2026",
+            "summary": "Monthly update of PSNI anti-social behaviour statistics.",
+            "release_date": "2027-01-28T09:30:00Z",
+            "display_date": "28 January 2027 9:30am (confirmed)",
+            "updated": "2026-12-02T12:47:28Z",
+            "org": "PSNI",
+            "type": "OS",
+            "status": "confirmed"
+        },
+        {
+            "id": "motoring-offences-statistics-in-northern-ireland-to-30-november-2026",
+            "title": "Motoring offences statistics in Northern Ireland to 30 November 2026",
+            "summary": "Monthly update of statistics relating to Motoring Offences in Northern Ireland.\n\nFurther Information: The next motoring offences monthly report, to 31st October 2026, was originally planned to be published in December 2026. However, due to resource constraints leading up to the holiday period, as well as reduced data quality as a result of the significantly earlier than usual publication date the October 2026 figures will be released along with the statistics to 30th November 2026, on 28th January 2027.",
+            "release_date": "2027-01-28T09:30:00Z",
+            "display_date": "28 January 2027 9:30am (confirmed)",
+            "updated": "2026-12-02T12:23:24Z",
+            "org": "PSNI",
             "type": "AOS",
             "status": "confirmed"
         },
@@ -1961,6 +2027,17 @@
             "status": "confirmed"
         },
         {
+            "id": "anti-social-behaviour-incidents-in-northern-ireland-period-ending-31-january-2027",
+            "title": "Anti-social behaviour incidents in Northern Ireland, period ending 31 January 2027",
+            "summary": "Monthly update of PSNI anti-social behaviour statistics.",
+            "release_date": "2027-02-25T09:30:00Z",
+            "display_date": "25 February 2027 9:30am (confirmed)",
+            "updated": "2026-12-02T13:05:02Z",
+            "org": "PSNI",
+            "type": "OS",
+            "status": "confirmed"
+        },
+        {
             "id": "prescription-cost-analysis-for-northern-ireland-2026",
             "title": "Prescription Cost Analysis for Northern Ireland, 2026",
             "summary": "Prescription Cost Analysis provides the number of items and net ingredient cost of all prescriptions dispensed in NI. Drugs are listed by BNF therapeutic class.",
@@ -2134,6 +2211,17 @@
             "updated": "2026-07-30T12:06:28Z",
             "org": "NISRA",
             "type": "AOS",
+            "status": "confirmed"
+        },
+        {
+            "id": "anti-social-behaviour-incidents-in-northern-ireland-period-ending-28-february-2027",
+            "title": "Anti-social behaviour incidents in Northern Ireland, period ending 28 February 2027",
+            "summary": "Monthly update of PSNI anti-social behaviour statistics.",
+            "release_date": "2027-03-25T09:30:00Z",
+            "display_date": "25 March 2027 9:30am (confirmed)",
+            "updated": "2026-12-02T13:12:47Z",
+            "org": "PSNI",
+            "type": "OS",
             "status": "confirmed"
         },
         {
