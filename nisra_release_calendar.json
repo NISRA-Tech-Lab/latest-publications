@@ -1,7 +1,40 @@
 {
     "name": "nisra release calendar",
-    "modified": "2026-12-02T00:54:58Z",
+    "modified": "2026-12-02T09:38:43Z",
     "entries": [
+        {
+            "id": "northern-ireland-road-network-and-condition-statistics-2025-26",
+            "title": "Northern Ireland Road Network and Condition Statistics 2025-26",
+            "summary": "This report presents statistics on the road network in Northern Ireland and it brings together information on road lengths, condition and expenditure.",
+            "url": "https://www.infrastructure-ni.gov.uk/topics/road-network-and-condition",
+            "release_date": "2026-12-02T07:00:00Z",
+            "display_date": "2 December 2026",
+            "org": "DfI",
+            "updated": "2026-12-02T09:30:03Z",
+            "type": "OS"
+        },
+        {
+            "id": "northern-ireland-housing-bulletin-july-september-2026",
+            "title": "Northern Ireland Housing Bulletin July - September 2026",
+            "summary": "A quarterly bulletin containing information on new social housing starts and completions, social housing demand, homelessness, and new dwelling sales and prices from the National House Building Council (NHBC).",
+            "url": "https://www.communities-ni.gov.uk/articles/northern-ireland-housing-bulletin",
+            "release_date": "2026-12-02T07:00:00Z",
+            "display_date": "2 December 2026",
+            "org": "DfC",
+            "updated": "2026-12-02T09:30:03Z",
+            "type": "AOS"
+        },
+        {
+            "id": "northern-ireland-abortion-statistics-202526",
+            "title": "Northern Ireland abortion statistics 2025/26",
+            "summary": "The number of medical and surgical abortions at health and social care trusts in Northern Ireland during 2020/21 to 2025/26.",
+            "url": "https://www.health-ni.gov.uk/articles/termination-pregnancy",
+            "release_date": "2026-12-02T07:00:00Z",
+            "display_date": "2 December 2026",
+            "org": "DoH",
+            "updated": "2026-12-02T09:30:03Z",
+            "type": "OS"
+        },
         {
             "id": "deaths-registered-in-northern-ireland-week-ending-20-november-2026",
             "title": "Deaths Registered in Northern Ireland - Week ending 20 November 2026",
@@ -1070,72 +1103,6 @@
             "type": "OS"
         },
         {
-            "id": "security-situation-statistics-for-northern-ireland-period-ending-30-september-2026",
-            "title": "Security Situation Statistics for Northern Ireland, period ending 30 September 2026",
-            "summary": "Monthly update of statistics relating to the security situation in Northern Ireland.",
-            "url": "https://www.psni.police.uk/official-statistics/security-situation-statistics",
-            "release_date": "2026-10-09T07:00:00Z",
-            "display_date": "9 October 2026",
-            "org": "PSNI",
-            "updated": "2026-10-09T09:30:03Z",
-            "type": "AOS"
-        },
-        {
-            "id": "deaths-registered-in-northern-ireland-week-ending-2-october-2026",
-            "title": "Deaths Registered in Northern Ireland - Week ending 2 October 2026",
-            "summary": "Tables showing deaths registered in Northern Ireland in 2026, up to and including 2 October 2026.",
-            "url": "https://www.nisra.gov.uk/statistics/death-statistics/weekly-death-registrations-northern-ireland",
-            "release_date": "2026-10-09T07:00:00Z",
-            "display_date": "9 October 2026",
-            "org": "NISRA",
-            "updated": "2026-10-09T09:30:03Z",
-            "type": "AOS"
-        },
-        {
-            "id": "experience-of-crime-and-perceptions-of-crime-policing-and-justice-and-organised-crime-findings-from-the-202425-northern-ireland-safe-community-survey",
-            "title": "Experience of Crime and Perceptions of Crime, Policing and Justice and Organised Crime: Findings from the 2024/25 Northern Ireland Safe Community Survey",
-            "summary": "Findings from the 2024/25 Northern Ireland Safe Community Survey. Regarding experience of crime, attitudes towards crime, policing and justice and organised crime.",
-            "url": "https://www.justice-ni.gov.uk/publications/experience-crime-and-perceptions-crime-policing-and-justice-and-organised-crime-findings-202425-northern-ireland-safe-community-survey-niscs",
-            "release_date": "2026-10-09T07:00:00Z",
-            "display_date": "9 October 2026",
-            "org": "DoJ",
-            "updated": "2026-10-09T09:30:00Z",
-            "type": "OS"
-        },
-        {
-            "id": "northern-ireland-road-network-and-condition-statistics-2025-26",
-            "title": "Northern Ireland Road Network and Condition Statistics 2025-26",
-            "summary": "This report presents statistics on the road network in Northern Ireland and it brings together information on road lengths, condition and expenditure.",
-            "release_date": "2026-12-02T09:30:00Z",
-            "display_date": "2 December 2026 9:30am (confirmed)",
-            "updated": "2026-11-04T15:46:41Z",
-            "org": "DfI",
-            "type": "OS",
-            "status": "confirmed"
-        },
-        {
-            "id": "northern-ireland-abortion-statistics-202526",
-            "title": "Northern Ireland abortion statistics 2025/26",
-            "summary": "The number of medical and surgical abortions at health and social care trusts in Northern Ireland during 2020/21 to 2025/26.",
-            "release_date": "2026-12-02T09:30:00Z",
-            "display_date": "2 December 2026 9:30am (confirmed)",
-            "updated": "2026-11-02T08:24:44Z",
-            "org": "DoH",
-            "type": "OS",
-            "status": "confirmed"
-        },
-        {
-            "id": "northern-ireland-housing-bulletin-july-september-2026",
-            "title": "Northern Ireland Housing Bulletin July - September 2026",
-            "summary": "A quarterly bulletin containing information on new social housing starts and completions, social housing demand, homelessness, and new dwelling sales and prices from the National House Building Council (NHBC).",
-            "release_date": "2026-12-02T09:30:00Z",
-            "display_date": "2 December 2026 9:30am (confirmed)",
-            "updated": "2026-10-15T12:11:33Z",
-            "org": "DfC",
-            "type": "AOS",
-            "status": "confirmed"
-        },
-        {
             "id": "electricity-consumption-and-renewable-generation-in-northern-ireland-year-ending-september-2026",
             "title": "Electricity Consumption and Renewable Generation in Northern Ireland: Year Ending September 2026",
             "summary": "This publication aids reporting on performance against the Northern Ireland Energy Strategy ‘Path to Net Zero Energy’ and the Climate Change Act.",
@@ -1261,11 +1228,11 @@
             "title": "Young Persons’ Behaviour and Attitudes Survey 2025 - Gambling – a health perspective",
             "summary": "This publication presents findings from the gambling module in the 2025 Young Persons Behaviour and Attitudes Survey, Northern Ireland.",
             "release_date": "2026-12-09T09:30:00Z",
-            "display_date": "9 December 2026 9:30am (provisional)",
-            "updated": "2026-11-16T15:54:38Z",
+            "display_date": "9 December 2026 9:30am (confirmed)",
+            "updated": "2026-12-02T08:14:07Z",
             "org": "DoH",
             "type": "OS",
-            "status": "provisional"
+            "status": "confirmed"
         },
         {
             "id": "experience-of-gambling-by-young-people-in-northern-ireland-2025",
