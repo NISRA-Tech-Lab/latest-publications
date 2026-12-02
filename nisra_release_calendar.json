@@ -1,6 +1,6 @@
 {
     "name": "nisra release calendar",
-    "modified": "2026-12-01T09:42:19Z",
+    "modified": "2026-12-02T00:43:20Z",
     "entries": [
         {
             "id": "deaths-registered-in-northern-ireland-week-ending-20-november-2026",
@@ -1103,17 +1103,6 @@
             "type": "OS"
         },
         {
-            "id": "life-expectancy-in-northern-ireland-2023-25",
-            "title": "Life Expectancy in Northern Ireland 2023-25",
-            "summary": "This report presents the latest official estimates of life expectancy, healthy life expectancy and disability-free life expectancy for Northern Ireland.",
-            "release_date": "2026-12-01T09:30:00Z",
-            "display_date": "1 December 2026 9:30am (confirmed)",
-            "updated": "2026-11-17T12:09:21Z",
-            "org": "DoH",
-            "type": "OS",
-            "status": "confirmed"
-        },
-        {
             "id": "northern-ireland-road-network-and-condition-statistics-2025-26",
             "title": "Northern Ireland Road Network and Condition Statistics 2025-26",
             "summary": "This report presents statistics on the road network in Northern Ireland and it brings together information on road lengths, condition and expenditure.",
@@ -2038,6 +2027,17 @@
             "status": "provisional"
         },
         {
+            "id": "northern-ireland-courts-and-tribunals-service-quarterly-provisional-figures-october-to-december-2026",
+            "title": "Northern Ireland Courts and Tribunals Service Quarterly Provisional Figures October to December 2026",
+            "summary": "Statistics for the Northern Ireland Court and Tribunals Service for the quarter October to December 2026",
+            "release_date": "2027-02-26T09:30:00Z",
+            "display_date": "26 February 2027 9:30am (confirmed)",
+            "updated": "2026-12-01T11:16:07Z",
+            "org": "NICTS",
+            "type": "AOS",
+            "status": "confirmed"
+        },
+        {
             "id": "deaths-registered-in-northern-ireland-week-ending-19-february-2027",
             "title": "Deaths Registered in Northern Ireland - Week ending 19 February 2027",
             "summary": "Tables showing deaths registered in Northern Ireland in 2027, up to and including 19 February 2027.",
@@ -2045,17 +2045,6 @@
             "display_date": "26 February 2027 9:30am (confirmed)",
             "updated": "2026-10-12T15:24:13Z",
             "org": "NISRA",
-            "type": "AOS",
-            "status": "confirmed"
-        },
-        {
-            "id": "northern-ireland-courts-and-tribunals-service-quarterly-provisional-figures-october-to-december-2026",
-            "title": "Northern Ireland Courts and Tribunals Service Quarterly Provisional Figures October to December 2026",
-            "summary": "Statistics for the Northern Ireland Court and Tribunals Service for the quarter October to December 2026",
-            "release_date": "2027-02-26T09:30:00Z",
-            "display_date": "26 February 2027 9:30am (confirmed)",
-            "updated": "2026-03-24T09:09:24Z",
-            "org": "NICTS",
             "type": "AOS",
             "status": "confirmed"
         },
@@ -2325,11 +2314,11 @@
         },
         {
             "id": "nicts-quarterly-provisional-figures-january-to-march-2027",
-            "title": "NICTS Quarterly Provisional Figures January to March 2027 ",
+            "title": "Northern Ireland Courts and Tribunals Service Quarterly Provisional Figures January to March 2027",
             "summary": "Statistics for the Northern Ireland Court and Tribunals Service for the quarter January to March 2027.",
             "release_date": "2027-05-28T09:30:00Z",
             "display_date": "28 May 2027 9:30am (confirmed)",
-            "updated": "2026-06-30T08:43:15Z",
+            "updated": "2026-12-01T11:16:49Z",
             "org": "NICTS",
             "type": "AOS",
             "status": "confirmed"
@@ -2556,11 +2545,11 @@
         },
         {
             "id": "nicts-quarterly-provisional-figures-april-to-june-2027",
-            "title": "NICTS Quarterly Provisional Figures April to June 2027 ",
+            "title": "Northern Ireland Courts and Tribunals Service Quarterly Provisional Figures April to June 2027",
             "summary": "Statistics for the Northern Ireland Court and Tribunals Service for the quarter April to June 2027.",
             "release_date": "2027-08-27T09:30:00Z",
             "display_date": "27 August 2027 9:30am (confirmed)",
-            "updated": "2026-06-30T08:51:23Z",
+            "updated": "2026-12-01T11:17:38Z",
             "org": "NICTS",
             "type": "AOS",
             "status": "confirmed"
@@ -2710,11 +2699,11 @@
         },
         {
             "id": "nicts-quarterly-provisional-figures-july-to-september-2027",
-            "title": "NICTS Quarterly Provisional Figures July to September 2027",
+            "title": "Northern Ireland Courts and Tribunals Service Quarterly Provisional Figures July to September 2027",
             "summary": "Statistics for the Northern Ireland Court and Tribunals Service for the quarter July to September 2027.",
             "release_date": "2027-11-26T09:30:00Z",
             "display_date": "26 November 2027 9:30am (confirmed)",
-            "updated": "2026-06-30T08:56:44Z",
+            "updated": "2026-12-01T11:18:23Z",
             "org": "NICTS",
             "type": "AOS",
             "status": "confirmed"
