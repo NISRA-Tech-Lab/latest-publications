@@ -1,7 +1,18 @@
 {
     "name": "nisra release calendar",
-    "modified": "2026-12-02T14:01:12Z",
+    "modified": "2026-12-03T06:01:57Z",
     "entries": [
+        {
+            "id": "life-expectancy-in-northern-ireland-2023-25",
+            "title": "Life Expectancy in Northern Ireland 2023-25",
+            "summary": "This report presents the latest official estimates of life expectancy, healthy life expectancy and disability-free life expectancy for Northern Ireland.",
+            "url": "https://www.health-ni.gov.uk/articles/life-expectancy-northern-ireland",
+            "release_date": "2026-12-02T07:00:00Z",
+            "display_date": "2 December 2026",
+            "org": "DoH",
+            "updated": "2026-12-02T15:38:12Z",
+            "type": "OS"
+        },
         {
             "id": "northern-ireland-road-network-and-condition-statistics-2025-26",
             "title": "Northern Ireland Road Network and Condition Statistics 2025-26",
@@ -1092,17 +1103,6 @@
             "type": "AOS"
         },
         {
-            "id": "skills-for-life-and-work-bulletin-aug-22-to-apr-26",
-            "title": "Skills for Life and Work Bulletin - Aug 22 to Apr 26.",
-            "summary": "This publication covers key information on the Skills for Life and Work programme in Northern Ireland including the number of starts and leavers and occupancy.",
-            "url": "https://www.economy-ni.gov.uk/articles/skills-life-and-work-statistics",
-            "release_date": "2026-10-09T07:00:00Z",
-            "display_date": "9 October 2026",
-            "org": "DfE",
-            "updated": "2026-10-09T09:30:04Z",
-            "type": "OS"
-        },
-        {
             "id": "electricity-consumption-and-renewable-generation-in-northern-ireland-year-ending-september-2026",
             "title": "Electricity Consumption and Renewable Generation in Northern Ireland: Year Ending September 2026",
             "summary": "This publication aids reporting on performance against the Northern Ireland Energy Strategy ‘Path to Net Zero Energy’ and the Climate Change Act.",
@@ -1576,6 +1576,17 @@
             "status": "confirmed"
         },
         {
+            "id": "security-situation-statistics-for-northern-ireland-period-ending-31-december-2026",
+            "title": "Security Situation Statistics for Northern Ireland, period ending 31 December 2026",
+            "summary": "Monthly update of statistics relating to the security situation in Northern Ireland.",
+            "release_date": "2027-01-08T09:30:00Z",
+            "display_date": "8 January 2027 9:30am (confirmed)",
+            "updated": "2026-12-02T14:30:32Z",
+            "org": "PSNI",
+            "type": "AOS",
+            "status": "confirmed"
+        },
+        {
             "id": "shoplifting-assault-on-police-and-anti-social-behaviour-in-northern-ireland-1-december-2026-to-2-january-2027",
             "title": "Shoplifting, Assault on Police and Anti-Social Behaviour in Northern Ireland, 1 December 2026 to 2 January 2027",
             "summary": "Selected police recorded crime and anti-social behaviour statistics relating to Op Season’s Greetings.",
@@ -1752,12 +1763,34 @@
             "status": "confirmed"
         },
         {
+            "id": "drug-seizures-and-arrests-in-northern-ireland-period-ending-31-december-2026",
+            "title": "Drug seizures and arrests in Northern Ireland, period ending 31 December 2026",
+            "summary": "Quarterly update of class A, B and C drug seizure incidents and arrests by PSNI.",
+            "release_date": "2027-01-28T09:30:00Z",
+            "display_date": "28 January 2027 9:30am (confirmed)",
+            "updated": "2026-12-02T14:26:51Z",
+            "org": "PSNI",
+            "type": "OS",
+            "status": "confirmed"
+        },
+        {
+            "id": "agricultural-and-rural-crime-in-northern-ireland-period-ending-31-december-2026",
+            "title": "Agricultural and Rural Crime in Northern Ireland, period ending 31 December 2026",
+            "summary": "Quarterly update of Agricultural and Rural Crime.",
+            "release_date": "2027-01-28T09:30:00Z",
+            "display_date": "28 January 2027 9:30am (confirmed)",
+            "updated": "2026-12-02T14:17:24Z",
+            "org": "PSNI",
+            "type": "OS",
+            "status": "confirmed"
+        },
+        {
             "id": "police-recorded-crime-in-northern-ireland-period-ending-31-december-2026",
-            "title": "•\tPolice recorded crime in Northern Ireland, period ending 31 December 2026",
+            "title": "Police recorded crime in Northern Ireland, period ending 31 December 2026",
             "summary": "Monthly update of PSNI recorded crime statistics.",
             "release_date": "2027-01-28T09:30:00Z",
             "display_date": "28 January 2027 9:30am (confirmed)",
-            "updated": "2026-12-02T14:00:52Z",
+            "updated": "2026-12-02T14:02:56Z",
             "org": "PSNI",
             "type": "AOS",
             "status": "confirmed"
@@ -1816,6 +1849,17 @@
             "org": "DAERA",
             "type": "AOS",
             "status": "provisional"
+        },
+        {
+            "id": "police-recorded-injury-road-traffic-collisions-and-casualties-northern-ireland-monthly-report-to-30-november-2026",
+            "title": "Police recorded injury road traffic collisions and casualties Northern Ireland monthly report to 30 November 2026",
+            "summary": "Monthly statistics update relating to injury road traffic collisions reported to Police.",
+            "release_date": "2027-01-29T09:30:00Z",
+            "display_date": "29 January 2027 9:30am (confirmed)",
+            "updated": "2026-12-02T15:46:41Z",
+            "org": "PSNI",
+            "type": "AOS",
+            "status": "confirmed"
         },
         {
             "id": "deaths-registered-in-northern-ireland-week-ending-22-january-2027",
@@ -1895,6 +1939,17 @@
             "status": "provisional"
         },
         {
+            "id": "security-situation-statistics-for-northern-ireland-period-ending-31-january-2027",
+            "title": "Security Situation Statistics for Northern Ireland, period ending 31 January 2027",
+            "summary": "Monthly update of statistics relating to the security situation in Northern Ireland.",
+            "release_date": "2027-02-05T09:30:00Z",
+            "display_date": "5 February 2027 9:30am (confirmed)",
+            "updated": "2026-12-02T14:32:57Z",
+            "org": "PSNI",
+            "type": "AOS",
+            "status": "confirmed"
+        },
+        {
             "id": "deaths-registered-in-northern-ireland-week-ending-29-january-2027",
             "title": "Deaths Registered in Northern Ireland - Week ending 29 January 2027",
             "summary": "Tables showing deaths registered in Northern Ireland in 2027, up to and including 29 January 2027.",
@@ -1947,6 +2002,17 @@
             "updated": "2026-10-23T15:58:08Z",
             "org": "NISRA",
             "type": "AOS",
+            "status": "confirmed"
+        },
+        {
+            "id": "stop-and-search-statistics-for-northern-ireland-period-ending-31-december-2026",
+            "title": "Stop and Search statistics for Northern Ireland, period ending 31 December 2026",
+            "summary": "Quarterly update of persons stopped and searched by PSNI.",
+            "release_date": "2027-02-17T09:30:00Z",
+            "display_date": "17 February 2027 9:30am (confirmed)",
+            "updated": "2026-12-02T14:47:33Z",
+            "org": "PSNI",
+            "type": "OS",
             "status": "confirmed"
         },
         {
@@ -2024,6 +2090,39 @@
             "updated": "2026-01-28T10:28:17Z",
             "org": "DfC",
             "type": "OS",
+            "status": "confirmed"
+        },
+        {
+            "id": "hate-incidents-and-crimes-in-northern-ireland-period-ending-31-december-2026",
+            "title": "Hate incidents and crimes in Northern Ireland, period ending 31 December 2026",
+            "summary": "Quarterly update of incidents and crimes with a hate motivation reported to PSNI.",
+            "release_date": "2027-02-25T09:30:00Z",
+            "display_date": "25 February 2027 9:30am (confirmed)",
+            "updated": "2026-12-02T14:24:07Z",
+            "org": "PSNI",
+            "type": "OS",
+            "status": "confirmed"
+        },
+        {
+            "id": "domestic-abuse-incidents-and-crimes-in-northern-ireland-period-ending-31-december-2026",
+            "title": "Domestic abuse incidents and crimes in Northern Ireland, period ending 31 December 2026",
+            "summary": "Quarterly update of incidents and crimes with a domestic abuse motivation reported to PSNI.",
+            "release_date": "2027-02-25T09:30:00Z",
+            "display_date": "25 February 2027 9:30am (confirmed)",
+            "updated": "2026-12-02T14:20:23Z",
+            "org": "PSNI",
+            "type": "OS",
+            "status": "confirmed"
+        },
+        {
+            "id": "police-recorded-crime-in-northern-ireland-period-ending-31-january-2027",
+            "title": "Police recorded crime in Northern Ireland, period ending 31 January 2027",
+            "summary": "Monthly update of PSNI recorded crime statistics.",
+            "release_date": "2027-02-25T09:30:00Z",
+            "display_date": "25 February 2027 9:30am (confirmed)",
+            "updated": "2026-12-02T14:10:51Z",
+            "org": "PSNI",
+            "type": "AOS",
             "status": "confirmed"
         },
         {
@@ -2159,6 +2258,17 @@
             "status": "provisional"
         },
         {
+            "id": "security-situation-statistics-for-northern-ireland-period-ending-28-february-2027",
+            "title": "Security Situation Statistics for Northern Ireland, period ending 28 February 2027",
+            "summary": "Monthly update of statistics relating to the security situation in Northern Ireland.",
+            "release_date": "2027-03-05T09:30:00Z",
+            "display_date": "5 March 2027 9:30am (confirmed)",
+            "updated": "2026-12-02T14:35:24Z",
+            "org": "PSNI",
+            "type": "AOS",
+            "status": "confirmed"
+        },
+        {
             "id": "deaths-registered-in-northern-ireland-week-ending-26-february-2027",
             "title": "Deaths Registered in Northern Ireland - Week ending 26 February 2027",
             "summary": "Tables showing deaths registered in Northern Ireland in 2027, up to and including 26 February 2027.",
@@ -2210,6 +2320,28 @@
             "display_date": "18 March 2027 9:30am (confirmed)",
             "updated": "2026-07-30T12:06:28Z",
             "org": "NISRA",
+            "type": "AOS",
+            "status": "confirmed"
+        },
+        {
+            "id": "police-recorded-injury-road-traffic-collisions-and-casualties-northern-ireland-calendar-year-report-to-31-december-2026",
+            "title": "Police recorded injury road traffic collisions and casualties Northern Ireland Calendar Year report to 31 December 2026",
+            "summary": "Calendar Year update relating to injury road traffic collisions reported to Police.",
+            "release_date": "2027-03-25T09:30:00Z",
+            "display_date": "25 March 2027 9:30am (confirmed)",
+            "updated": "2026-12-02T15:53:51Z",
+            "org": "PSNI",
+            "type": "AOS",
+            "status": "confirmed"
+        },
+        {
+            "id": "police-recorded-crime-in-northern-ireland-period-ending-28-february-2027",
+            "title": "Police recorded crime in Northern Ireland, period ending 28 February 2027",
+            "summary": "Monthly update of PSNI recorded crime statistics.",
+            "release_date": "2027-03-25T09:30:00Z",
+            "display_date": "25 March 2027 9:30am (confirmed)",
+            "updated": "2026-12-02T14:14:04Z",
+            "org": "PSNI",
             "type": "AOS",
             "status": "confirmed"
         },
