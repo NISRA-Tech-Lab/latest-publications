@@ -1,7 +1,51 @@
 {
     "name": "nisra release calendar",
-    "modified": "2026-12-04T06:44:49Z",
+    "modified": "2026-12-04T09:38:45Z",
     "entries": [
+        {
+            "id": "northern-ireland-hsc-workforce-statistics-september-2026",
+            "title": "Northern Ireland HSC Workforce Statistics September 2026",
+            "summary": "A quarterly summary of HSC staff",
+            "url": "https://www.health-ni.gov.uk/articles/staff-numbers",
+            "release_date": "2026-12-04T07:00:00Z",
+            "display_date": "4 December 2026",
+            "org": "DoH",
+            "updated": "2026-12-04T09:30:01Z",
+            "type": "OS"
+        },
+        {
+            "id": "northern-ireland-hsc-active-recruitment-statistics-september-2026",
+            "title": "Northern Ireland HSC Active Recruitment Statistics September 2026",
+            "summary": "A quarterly publication of HSC vacancies",
+            "url": "https://www.health-ni.gov.uk/articles/staff-vacancies",
+            "release_date": "2026-12-04T07:00:00Z",
+            "display_date": "4 December 2026",
+            "org": "DoH",
+            "updated": "2026-12-04T09:30:01Z",
+            "type": "OS"
+        },
+        {
+            "id": "deaths-registered-in-northern-ireland-week-ending-27-november-2026",
+            "title": "Deaths Registered in Northern Ireland - Week ending 27 November 2026",
+            "summary": "Tables showing deaths registered in Northern Ireland in 2026, up to and including 27 November 2026.",
+            "url": "https://www.nisra.gov.uk/publications/weekly-death-registrations-northern-ireland-2026",
+            "release_date": "2026-12-04T07:00:00Z",
+            "display_date": "4 December 2026",
+            "org": "NISRA",
+            "updated": "2026-12-04T09:30:01Z",
+            "type": "AOS"
+        },
+        {
+            "id": "security-situation-statistics-for-northern-ireland-period-ending-30-november-2026",
+            "title": "Security Situation Statistics for Northern Ireland, period ending 30 November 2026",
+            "summary": "Monthly update of statistics relating to the security situation in Northern Ireland.",
+            "url": "https://www.psni.police.uk/official-statistics/security-situation-statistics",
+            "release_date": "2026-12-04T07:00:00Z",
+            "display_date": "4 December 2026",
+            "org": "PSNI",
+            "updated": "2026-12-04T09:30:01Z",
+            "type": "AOS"
+        },
         {
             "id": "northern-ireland-waiting-time-statistics-inpatient-and-day-case-waiting-times-september-2026",
             "title": "Northern Ireland waiting time statistics: inpatient and day case waiting times September 2026",
@@ -1057,94 +1101,6 @@
             "org": "DfE",
             "updated": "2026-10-21T09:30:00Z",
             "type": "OS"
-        },
-        {
-            "id": "ni-labour-market-statistics-october-2026",
-            "title": "NI Labour Market statistics: October 2026",
-            "summary": "The NI Labour Market report includes latest statistics on employment, unemployment, inactivity, employees, jobseekers, vacancies, redundancies and earnings.",
-            "url": "https://www.nisra.gov.uk/statistics/labour-market-and-social-welfare/labour-market-overview",
-            "release_date": "2026-10-20T07:00:00Z",
-            "display_date": "20 October 2026",
-            "org": "NISRA",
-            "updated": "2026-10-20T07:00:02Z",
-            "type": "AOS"
-        },
-        {
-            "id": "dva-monthly-tests-conducted-statistics-september-2026",
-            "title": "DVA Monthly Tests Conducted Statistics: September 2026",
-            "summary": "A monthly publication providing statistics on vehicle, driver, and theory tests conducted by the Driver & Vehicle Agency (DVA) in Northern Ireland.",
-            "url": "https://www.infrastructure-ni.gov.uk/publications/driver-and-vehicle-agency-monthly-tests-conducted-statistics-september-2026",
-            "release_date": "2026-10-16T07:00:00Z",
-            "display_date": "16 October 2026",
-            "org": "DfI",
-            "updated": "2026-10-16T09:30:08Z",
-            "type": "OS"
-        },
-        {
-            "id": "deaths-registered-in-northern-ireland-week-ending-9-october-2026",
-            "title": "Deaths Registered in Northern Ireland - Week ending 9 October 2026",
-            "summary": "Tables showing deaths registered in Northern Ireland in 2026, up to and including 9 October 2026.",
-            "url": "https://www.nisra.gov.uk/statistics/death-statistics/weekly-death-registrations-northern-ireland",
-            "release_date": "2026-10-16T07:00:00Z",
-            "display_date": "16 October 2026",
-            "org": "NISRA",
-            "updated": "2026-10-16T09:30:08Z",
-            "type": "AOS"
-        },
-        {
-            "id": "childrens-social-care-statistics-for-northern-ireland-202526",
-            "title": "Childrens Social Care Statistics for Northern Ireland 2025/26",
-            "summary": "Children’s social care statistics for Northern Ireland presents figures, collected from each of the five health and social care trusts, for children in need at 31 March and year ending 31 March.",
-            "url": "https://www.health-ni.gov.uk/articles/children-need",
-            "release_date": "2026-10-15T07:00:00Z",
-            "display_date": "15 October 2026",
-            "org": "DoH",
-            "updated": "2026-10-15T09:30:01Z",
-            "type": "AOS"
-        },
-        {
-            "id": "northern-ireland-hsc-active-recruitment-statistics-september-2026",
-            "title": "Northern Ireland HSC Active Recruitment Statistics September 2026",
-            "summary": "A quarterly publication of HSC vacancies",
-            "release_date": "2026-12-04T09:30:00Z",
-            "display_date": "4 December 2026 9:30am (confirmed)",
-            "updated": "2026-11-27T16:51:35Z",
-            "org": "DoH",
-            "type": "OS",
-            "status": "confirmed"
-        },
-        {
-            "id": "northern-ireland-hsc-workforce-statistics-september-2026",
-            "title": "Northern Ireland HSC Workforce Statistics September 2026",
-            "summary": "A quarterly summary of HSC staff",
-            "release_date": "2026-12-04T09:30:00Z",
-            "display_date": "4 December 2026 9:30am (confirmed)",
-            "updated": "2026-11-27T16:42:19Z",
-            "org": "DoH",
-            "type": "OS",
-            "status": "confirmed"
-        },
-        {
-            "id": "deaths-registered-in-northern-ireland-week-ending-27-november-2026",
-            "title": "Deaths Registered in Northern Ireland - Week ending 27 November 2026",
-            "summary": "Tables showing deaths registered in Northern Ireland in 2026, up to and including 27 November 2026.",
-            "release_date": "2026-12-04T09:30:00Z",
-            "display_date": "4 December 2026 9:30am (confirmed)",
-            "updated": "2026-10-12T13:30:12Z",
-            "org": "NISRA",
-            "type": "AOS",
-            "status": "confirmed"
-        },
-        {
-            "id": "security-situation-statistics-for-northern-ireland-period-ending-30-november-2026",
-            "title": "Security Situation Statistics for Northern Ireland, period ending 30 November 2026",
-            "summary": "Monthly update of statistics relating to the security situation in Northern Ireland.",
-            "release_date": "2026-12-04T09:30:00Z",
-            "display_date": "4 December 2026 9:30am (confirmed)",
-            "updated": "2026-08-10T14:35:20Z",
-            "org": "PSNI",
-            "type": "AOS",
-            "status": "confirmed"
         },
         {
             "id": "traineeships-level-2-academic-year-202526",
