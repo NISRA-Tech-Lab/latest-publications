@@ -1,6 +1,6 @@
 {
     "name": "nisra release calendar",
-    "modified": "2026-12-04T09:38:45Z",
+    "modified": "2026-12-04T13:49:30Z",
     "entries": [
         {
             "id": "northern-ireland-hsc-workforce-statistics-september-2026",
@@ -2148,6 +2148,28 @@
             "status": "provisional"
         },
         {
+            "id": "northern-ireland-waiting-time-statistics-inpatient-and-day-case-waiting-times-december-2026",
+            "title": "Northern Ireland waiting time statistics: inpatient and day case waiting times December 2026",
+            "summary": "This statistical release presents information on waiting times for admission for inpatient or day case treatment in Northern Ireland.",
+            "release_date": "2027-03-04T09:30:00Z",
+            "display_date": "4 March 2027 9:30am (provisional)",
+            "updated": "2026-12-04T09:51:19Z",
+            "org": "DoH",
+            "type": "AOS",
+            "status": "provisional"
+        },
+        {
+            "id": "northern-ireland-waiting-time-statistics-diagnostic-waiting-times-december-2026",
+            "title": "Northern Ireland waiting time statistics: diagnostic waiting times December 2026",
+            "summary": "Presents information on waiting times at the end of each quarter for a diagnostic service and diagnostic reporting turnaround times.",
+            "release_date": "2027-03-04T09:30:00Z",
+            "display_date": "4 March 2027 9:30am (provisional)",
+            "updated": "2026-12-04T09:51:16Z",
+            "org": "DoH",
+            "type": "OS",
+            "status": "provisional"
+        },
+        {
             "id": "security-situation-statistics-for-northern-ireland-period-ending-28-february-2027",
             "title": "Security Situation Statistics for Northern Ireland, period ending 28 February 2027",
             "summary": "Monthly update of statistics relating to the security situation in Northern Ireland.",
@@ -2254,6 +2276,17 @@
             "display_date": "March 2027 (provisional)",
             "updated": "2026-09-24T10:36:55Z",
             "org": "NISRA",
+            "type": "AOS",
+            "status": "provisional"
+        },
+        {
+            "id": "northern-ireland-waiting-time-statistics-cancer-waiting-times-october-december-2026",
+            "title": "Northern Ireland waiting time statistics: cancer waiting times October - December 2026",
+            "summary": "Presents information on waiting times for patients accessing cancer services at hospitals in Northern Ireland during each quarter.",
+            "release_date": "2027-04-01T09:30:00Z",
+            "display_date": "1 April 2027 9:30am (provisional)",
+            "updated": "2026-12-04T09:51:25Z",
+            "org": "DoH",
             "type": "AOS",
             "status": "provisional"
         },
@@ -2905,6 +2938,17 @@
             "org": "NISRA",
             "updated": "2025-05-16T00:00:00Z",
             "type": "R"
+        },
+        {
+            "id": "comparison-of-northern-ireland-statistical-population-dataset-with-official-midyear-estimates-20162025",
+            "title": "Comparison of Northern Ireland Statistical Population Dataset with Official Mid-Year Estimates, 2016–2025",
+            "summary": "This publication provides estimates from the Northern Ireland Statistical Population Dataset (SPD) by age, sex, and sub-Northern Ireland geography, and compares these estimates with the official Mid-Year Population Estimates (MYEs).",
+            "release_date": "2027-01-31T09:30:00Z",
+            "display_date": "January 2027 (provisional)",
+            "updated": "2026-12-04T13:45:16Z",
+            "org": "NISRA",
+            "type": "R",
+            "status": "provisional"
         }
     ],
     "cancelled": [
