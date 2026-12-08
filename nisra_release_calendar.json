@@ -1,6 +1,6 @@
 {
     "name": "nisra release calendar",
-    "modified": "2026-12-08T09:38:56Z",
+    "modified": "2026-12-08T17:27:41Z",
     "entries": [
         {
             "id": "traineeships-level-2-academic-year-202526",
@@ -1136,6 +1136,17 @@
             "status": "confirmed"
         },
         {
+            "id": "young-persons-behaviour-and-attitudes-survey-2025-substance-use-smoking-alcohol-drugs",
+            "title": "Young Persons Behaviour and Attitudes Survey 2025: Substance Use (Smoking, Alcohol & Drugs) ",
+            "summary": "This publication presents findings from the smoking, alcohol and drugs modules in the 2025 Young Persons Behaviour and Attitudes Survey, Northern Ireland.",
+            "release_date": "2026-12-10T09:30:00Z",
+            "display_date": "10 December 2026 9:30am (confirmed)",
+            "updated": "2026-12-08T10:48:12Z",
+            "org": "DoH",
+            "type": "OS",
+            "status": "confirmed"
+        },
+        {
             "id": "june-agricultural-and-horticultural-census-northern-ireland-2026",
             "title": "June agricultural and horticultural census, Northern Ireland 2026",
             "summary": "The data in this statistical publication are sourced from the Agricultural Census conducted in June each year. Data is collected on crop areas, livestock numbers and farm labour. Outputs include time series data and frequency distributions. Results are presented at Northern Ireland and sub-regional level.",
@@ -1145,17 +1156,6 @@
             "org": "DAERA",
             "type": "AOS",
             "status": "confirmed"
-        },
-        {
-            "id": "young-persons-behaviour-and-attitudes-survey-2025-substance-use-smoking-alcohol-drugs",
-            "title": "Young Persons Behaviour and Attitudes Survey 2025: Substance Use (Smoking, Alcohol & Drugs) ",
-            "summary": "This publication presents findings from the smoking, alcohol and drugs modules in the 2025 Young Persons Behaviour and Attitudes Survey, Northern Ireland.",
-            "release_date": "2026-12-10T09:30:00Z",
-            "display_date": "10 December 2026 9:30am (provisional)",
-            "updated": "2026-11-17T09:07:12Z",
-            "org": "DoH",
-            "type": "OS",
-            "status": "provisional"
         },
         {
             "id": "investigating-the-impact-of-the-cycling-proficiency-scheme-in-schools-in-northern-ireland-2026",
