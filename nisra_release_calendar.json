@@ -1,7 +1,18 @@
 {
     "name": "nisra release calendar",
-    "modified": "2026-12-08T05:17:25Z",
+    "modified": "2026-12-08T09:38:56Z",
     "entries": [
+        {
+            "id": "traineeships-level-2-academic-year-202526",
+            "title": "Traineeships (Level 2), academic year 2025/26",
+            "summary": "Statistics in this publication cover key information on the Traineeships (Level2) in Northern Ireland, including occupational areas, starts and achievement.",
+            "url": "https://www.economy-ni.gov.uk/articles/traineeships-level-2-ni-statistics",
+            "release_date": "2026-12-08T07:00:00Z",
+            "display_date": "8 December 2026",
+            "org": "DfE",
+            "updated": "2026-12-08T09:30:07Z",
+            "type": "OS"
+        },
         {
             "id": "northern-ireland-hsc-workforce-statistics-september-2026",
             "title": "Northern Ireland HSC Workforce Statistics September 2026",
@@ -1090,28 +1101,6 @@
             "org": "DoH",
             "updated": "2026-10-21T09:30:07Z",
             "type": "AOS"
-        },
-        {
-            "id": "northern-irelands-material-footprint-2001-to-2023",
-            "title": "Northern Ireland's Material Footprint: 2001 to 2023",
-            "summary": "Estimates of Northern Ireland's material footprint, also known as raw material consumption, covering 2001 to 2023.",
-            "url": "https://datavis.nisra.gov.uk/Economy/northern-irelands-material-footprint-2001-2023.html",
-            "release_date": "2026-10-21T07:00:00Z",
-            "display_date": "21 October 2026",
-            "org": "DfE",
-            "updated": "2026-10-21T09:30:00Z",
-            "type": "OS"
-        },
-        {
-            "id": "traineeships-level-2-academic-year-202526",
-            "title": "Traineeships (Level 2), academic year 2025/26",
-            "summary": "Statistics in this publication cover key information on the Traineeships (Level2) in Northern Ireland, including occupational areas, starts and achievement.",
-            "release_date": "2026-12-08T09:30:00Z",
-            "display_date": "8 December 2026 9:30am (confirmed)",
-            "updated": "2026-12-03T11:53:45Z",
-            "org": "DfE",
-            "type": "OS",
-            "status": "confirmed"
         },
         {
             "id": "young-persons-behaviour-and-attitudes-survey-2025-gambling-a-health-perspective",
