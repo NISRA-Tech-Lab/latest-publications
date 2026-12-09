@@ -1,6 +1,6 @@
 {
     "name": "nisra release calendar",
-    "modified": "2026-12-09T09:38:56Z",
+    "modified": "2026-12-09T19:41:34Z",
     "entries": [
         {
             "id": "young-persons-behaviour-and-attitudes-survey-2025-gambling-a-health-perspective",
@@ -1521,6 +1521,17 @@
             "status": "confirmed"
         },
         {
+            "id": "public-appointments-report-for-northern-ireland-202425-202526",
+            "title": "Public Appointments Report for Northern Ireland: 2024/25; 2025/26",
+            "summary": "This is a regular report detailing management information relating to public appointments in Northern Ireland in 2024/25; 2025/26",
+            "release_date": "2027-01-14T09:30:00Z",
+            "display_date": "14 January 2027 9:30am (confirmed)",
+            "updated": "2026-12-09T11:53:42Z",
+            "org": "TEO",
+            "type": "OS",
+            "status": "confirmed"
+        },
+        {
             "id": "monthly-occupancy-statistics-november-2026",
             "title": "Monthly Occupancy Statistics, November 2026",
             "summary": "The Hotel Occupancy Survey is an Accredited Official Statistics however the Small Service Accommodation Occupancy report is an Official Statistic.",
@@ -1596,6 +1607,17 @@
             "org": "DfI",
             "type": "AOS",
             "status": "provisional"
+        },
+        {
+            "id": "christmas-drinkdrug-drive-campaign-period-ending-1-january-2027",
+            "title": "Christmas Drink/Drug Drive Campaign, period ending 1 January 2027",
+            "summary": "This annual bulletin summarises available information in relation to the PSNI Christmas drink/drug driving campaign 2026/27, which ran from 1st December 2026 to 1st January 2027 inclusive, specifically the outcomes in terms of Preliminary Breath Tests (PBTs) and drink/drug driving arrests.",
+            "release_date": "2027-01-22T09:30:00Z",
+            "display_date": "22 January 2027 9:30am (confirmed)",
+            "updated": "2026-12-09T10:11:21Z",
+            "org": "PSNI",
+            "type": "OS",
+            "status": "confirmed"
         },
         {
             "id": "deaths-registered-in-northern-ireland-week-ending-15-january-2026",
@@ -1763,6 +1785,17 @@
             "status": "provisional"
         },
         {
+            "id": "northern-ireland-good-relations-indicators-2025-report",
+            "title": "Northern Ireland Good Relations Indicators 2025 Report",
+            "summary": "An annual publication monitoring progress against the Together: Building a United Community Strategy.",
+            "release_date": "2027-02-04T09:30:00Z",
+            "display_date": "4 February 2027 9:30am (confirmed)",
+            "updated": "2026-12-09T12:47:04Z",
+            "org": "TEO",
+            "type": "OS",
+            "status": "confirmed"
+        },
+        {
             "id": "general-ophthalmic-services-statistics-for-ni-quarter-3-202627",
             "title": "General Ophthalmic Services Statistics for NI, Quarter 3 2026/27",
             "summary": "This report presents activity and payment statistics related to Northern Ireland General Ophthalmic Services for quarter 3 of 2026/27.",
@@ -1902,6 +1935,17 @@
             "display_date": "23 February 2027 9:30am (provisional)",
             "updated": "2026-03-19T11:24:21Z",
             "org": "DoH",
+            "type": "OS",
+            "status": "provisional"
+        },
+        {
+            "id": "probation-board-ni-quarterly-caseload-quarter-2-202627--2",
+            "title": "Probation Board NI quarterly caseload, quarter 3, 2026/27",
+            "summary": "This quarterly report presents information on service users and caseload supervised by the Probation Board for Northern Ireland on 31st December 2026.",
+            "release_date": "2027-02-24T09:30:00Z",
+            "display_date": "24 February 2027 9:30am (provisional)",
+            "updated": "2026-12-09T14:30:35Z",
+            "org": "PBNI",
             "type": "OS",
             "status": "provisional"
         },
@@ -2199,6 +2243,17 @@
             "display_date": "18 March 2027 9:30am (confirmed)",
             "updated": "2026-07-30T12:06:28Z",
             "org": "NISRA",
+            "type": "AOS",
+            "status": "confirmed"
+        },
+        {
+            "id": "motoring-offences-statistics-in-northern-ireland-to-31-december-2026",
+            "title": "Motoring offences statistics in Northern Ireland to 31 December 2026",
+            "summary": "Calendar Year update of statistics relating to Motoring Offences in Northern Ireland.",
+            "release_date": "2027-03-25T09:30:00Z",
+            "display_date": "25 March 2027 9:30am (confirmed)",
+            "updated": "2026-12-09T09:47:09Z",
+            "org": "PSNI",
             "type": "AOS",
             "status": "confirmed"
         },
