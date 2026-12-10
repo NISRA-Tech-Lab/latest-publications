@@ -1,7 +1,73 @@
 {
     "name": "nisra release calendar",
-    "modified": "2026-12-10T06:22:08Z",
+    "modified": "2026-12-10T09:39:01Z",
     "entries": [
+        {
+            "id": "attitudes-towards-electric-vehicles-in-northern-ireland-202526--2",
+            "title": "Attitudes towards electric vehicles in Northern Ireland 2025/26",
+            "summary": "This report presents findings from the 2025/26 Continuous Household Survey in relation to attitudes towards electric vehicles.",
+            "url": "https://www.infrastructure-ni.gov.uk/articles/electric-cars-research",
+            "release_date": "2026-12-10T07:00:00Z",
+            "display_date": "10 December 2026",
+            "org": "DfI",
+            "updated": "2026-12-10T09:30:05Z",
+            "type": "OS"
+        },
+        {
+            "id": "investigating-the-impact-of-the-cycling-proficiency-scheme-in-schools-in-northern-ireland-2026",
+            "title": "Investigating the impact of the Cycling Proficiency Scheme in schools in Northern Ireland, 2026",
+            "summary": "This statistical brief was commissioned by DfI Active Travel.",
+            "url": "https://www.infrastructure-ni.gov.uk/articles/investigating-impact-cycling-proficiency-scheme-schools-northern-ireland",
+            "release_date": "2026-12-10T07:00:00Z",
+            "display_date": "10 December 2026",
+            "org": "DfI",
+            "updated": "2026-12-10T09:30:05Z",
+            "type": "OS"
+        },
+        {
+            "id": "young-persons-behaviour-and-attitudes-survey-2025-substance-use-smoking-alcohol-drugs",
+            "title": "Young Persons Behaviour and Attitudes Survey 2025: Substance Use (Smoking, Alcohol & Drugs)",
+            "summary": "This publication presents findings from the smoking, alcohol and drugs modules in the 2025 Young Persons Behaviour and Attitudes Survey, Northern Ireland.",
+            "url": "https://www.health-ni.gov.uk/articles/young-persons-behaviour-attitudes-survey",
+            "release_date": "2026-12-10T07:00:00Z",
+            "display_date": "10 December 2026",
+            "org": "DoH",
+            "updated": "2026-12-10T09:30:05Z",
+            "type": "OS"
+        },
+        {
+            "id": "annual-enrolments-at-grant-aided-schools-in-northern-ireland-2026-27-basic-provisional-statistics",
+            "title": "Annual enrolments at grant-aided schools in Northern Ireland, 2026-27: Basic provisional statistics",
+            "summary": "The data in the following bulletin are taken from the school enrolments census, which was conducted in October 2026.",
+            "url": "https://www.education-ni.gov.uk/articles/school-enrolments-overview",
+            "release_date": "2026-12-10T07:00:00Z",
+            "display_date": "10 December 2026",
+            "org": "DE",
+            "updated": "2026-12-10T09:30:05Z",
+            "type": "AOS"
+        },
+        {
+            "id": "our-population-what-matters-most-202526",
+            "title": "Our Population: What Matters Most, 2025/26",
+            "summary": "The most pressing issues people aged 16 and over face in their day-to-day lives in Northern Ireland.",
+            "url": "https://www.executiveoffice-ni.gov.uk/publications/our-population-what-matters-most-202526",
+            "release_date": "2026-12-10T07:00:00Z",
+            "display_date": "10 December 2026",
+            "org": "TEO",
+            "updated": "2026-12-10T09:30:05Z",
+            "type": "OS"
+        },
+        {
+            "id": "june-agricultural-and-horticultural-census-northern-ireland-2026",
+            "title": "June agricultural and horticultural census, Northern Ireland 2026",
+            "summary": "Results of the Northern Ireland June Agricultural and Horticultural Census.",
+            "url": "https://www.daera-ni.gov.uk/articles/agricultural-census-northern-ireland",
+            "release_date": "2026-12-10T07:00:00Z",
+            "display_date": "10 December 2026",
+            "org": "DAERA",
+            "updated": "2026-12-10T09:30:05Z",
+            "type": "AOS"
+        },
         {
             "id": "young-persons-behaviour-and-attitudes-survey-2025-gambling-a-health-perspective",
             "title": "Young Persons’ Behaviour and Attitudes Survey 2025 - Gambling – a health perspective",
@@ -1035,138 +1101,6 @@
             "org": "PSNI",
             "updated": "2026-10-29T09:30:04Z",
             "type": "AOS"
-        },
-        {
-            "id": "motoring-offences-statistics-in-northern-ireland-to-31-august-2026",
-            "title": "Motoring offences statistics in Northern Ireland to 31 August 2026",
-            "summary": "Monthly update of statistics relating to Motoring Offences in Northern Ireland.",
-            "url": "https://www.psni.police.uk/about-us/our-publications-and-reports/official-statistics/motoring-offence-statistics",
-            "release_date": "2026-10-29T07:00:00Z",
-            "display_date": "29 October 2026",
-            "org": "PSNI",
-            "updated": "2026-10-29T09:30:04Z",
-            "type": "AOS"
-        },
-        {
-            "id": "deaths-registered-in-northern-ireland-week-ending-16-october-2026",
-            "title": "Deaths Registered in Northern Ireland - Week ending 16 October 2026",
-            "summary": "Tables showing deaths registered in Northern Ireland in 2026, up to and including 16 October 2026.",
-            "url": "https://www.nisra.gov.uk/statistics/death-statistics/weekly-death-registrations-northern-ireland",
-            "release_date": "2026-10-23T07:00:00Z",
-            "display_date": "23 October 2026",
-            "org": "NISRA",
-            "updated": "2026-10-23T09:30:01Z",
-            "type": "AOS"
-        },
-        {
-            "id": "northern-ireland-planning-statistics-april-to-june-2026",
-            "title": "Northern Ireland planning statistics: April to June 2026",
-            "summary": "Provisional quarterly results for the first quarter of 2026/27. Northern Ireland planning volumes and processing performance data.",
-            "url": "https://www.infrastructure-ni.gov.uk/articles/planning-activity-statistics",
-            "release_date": "2026-10-22T07:00:00Z",
-            "display_date": "22 October 2026",
-            "org": "DfI",
-            "updated": "2026-10-22T09:30:06Z",
-            "type": "AOS"
-        },
-        {
-            "id": "employee-earnings-in-ni-2026",
-            "title": "Employee earnings in NI: 2026",
-            "summary": "The distribution and make-up of earnings and hours worked, by sex and full-time and part-time status, for employees in all industries and occupations.",
-            "url": "https://www.nisra.gov.uk/statistics/work-pay-and-benefits/annual-survey-hours-and-earnings",
-            "release_date": "2026-10-22T07:00:00Z",
-            "display_date": "22 October 2026",
-            "org": "NISRA",
-            "updated": "2026-10-22T09:30:05Z",
-            "type": "AOS"
-        },
-        {
-            "id": "complaints-received-by-the-police-ombudsman-for-northern-ireland-quarter-2-202627",
-            "title": "Complaints received by the Police Ombudsman for Northern Ireland, Quarter 2 2026/27",
-            "summary": "This quarterly bulletin presents the most recent statistics on the number of complaints and allegations received by the Police Ombudsman",
-            "url": "https://www.policeombudsman.org/statistics-and-research/quarterly-reports",
-            "release_date": "2026-10-22T07:00:00Z",
-            "display_date": "22 October 2026",
-            "org": "OPONI",
-            "updated": "2026-10-22T09:30:05Z",
-            "type": "OS"
-        },
-        {
-            "id": "emergency-care-waiting-time-statistics-july-september-2026",
-            "title": "Emergency Care Waiting Time Statistics (July - September 2026)",
-            "summary": "Time spent waiting in emergency care departments in Northern Ireland for new and unplanned review attendances, and performance against the ministerial target.",
-            "url": "https://www.health-ni.gov.uk/articles/emergency-care-waiting-times",
-            "release_date": "2026-10-22T07:00:00Z",
-            "display_date": "22 October 2026",
-            "org": "DoH",
-            "updated": "2026-10-22T09:30:04Z",
-            "type": "AOS"
-        },
-        {
-            "id": "young-persons-behaviour-and-attitudes-survey-2025-substance-use-smoking-alcohol-drugs",
-            "title": "Young Persons Behaviour and Attitudes Survey 2025: Substance Use (Smoking, Alcohol & Drugs) ",
-            "summary": "This publication presents findings from the smoking, alcohol and drugs modules in the 2025 Young Persons Behaviour and Attitudes Survey, Northern Ireland.",
-            "release_date": "2026-12-10T09:30:00Z",
-            "display_date": "10 December 2026 9:30am (confirmed)",
-            "updated": "2026-12-08T10:48:12Z",
-            "org": "DoH",
-            "type": "OS",
-            "status": "confirmed"
-        },
-        {
-            "id": "june-agricultural-and-horticultural-census-northern-ireland-2026",
-            "title": "June agricultural and horticultural census, Northern Ireland 2026",
-            "summary": "The data in this statistical publication are sourced from the Agricultural Census conducted in June each year. Data is collected on crop areas, livestock numbers and farm labour. Outputs include time series data and frequency distributions. Results are presented at Northern Ireland and sub-regional level.",
-            "release_date": "2026-12-10T09:30:00Z",
-            "display_date": "10 December 2026 9:30am (confirmed)",
-            "updated": "2026-11-26T13:01:38Z",
-            "org": "DAERA",
-            "type": "AOS",
-            "status": "confirmed"
-        },
-        {
-            "id": "investigating-the-impact-of-the-cycling-proficiency-scheme-in-schools-in-northern-ireland-2026",
-            "title": "Investigating the impact of the Cycling Proficiency Scheme in schools in Northern Ireland, 2026",
-            "summary": "This statistical brief was commissioned by DfI Active Travel. The paper considers any changes in the attitudes of children towards road safety issues associated with cycling following the completion of the Cycling Proficiency Scheme at school.",
-            "release_date": "2026-12-10T09:30:00Z",
-            "display_date": "10 December 2026 9:30am (confirmed)",
-            "updated": "2026-11-09T09:16:25Z",
-            "org": "DfI",
-            "type": "OS",
-            "status": "confirmed"
-        },
-        {
-            "id": "attitudes-towards-electric-vehicles-in-northern-ireland-202526",
-            "title": "Attitudes towards electric vehicles in Northern Ireland 2025/26\t \t",
-            "summary": "This report presents findings from the 2025/26 Continuous Household Survey in relation to attitudes towards electric vehicles.",
-            "release_date": "2026-12-10T09:30:00Z",
-            "display_date": "10 December 2026 9:30am (confirmed)",
-            "updated": "2026-11-06T15:34:52Z",
-            "org": "DfI",
-            "type": "OS",
-            "status": "confirmed"
-        },
-        {
-            "id": "annual-enrolments-at-grant-aided-schools-in-northern-ireland-2026-27-basic-provisional-statistics",
-            "title": "Annual enrolments at grant-aided schools in Northern Ireland, 2026-27: Basic provisional statistics",
-            "summary": "The data in the following bulletin are taken from the school enrolments census, which was conducted in October 2026.",
-            "release_date": "2026-12-10T09:30:00Z",
-            "display_date": "10 December 2026 9:30am (confirmed)",
-            "updated": "2026-11-05T15:39:31Z",
-            "org": "DE",
-            "type": "AOS",
-            "status": "confirmed"
-        },
-        {
-            "id": "what-matters-most-202526",
-            "title": "Our Population: What Matters Most, 2025/26",
-            "summary": "The most pressing issues people aged 16 and over face in their day-to-day lives in Northern Ireland.",
-            "release_date": "2026-12-10T09:30:00Z",
-            "display_date": "10 December 2026 9:30am (confirmed)",
-            "updated": "2026-11-05T11:37:02Z",
-            "org": "TEO",
-            "type": "OS",
-            "status": "confirmed"
         },
         {
             "id": "deaths-registered-in-northern-ireland-week-ending-4-december-2026",
