@@ -1,6 +1,6 @@
 {
     "name": "nisra release calendar",
-    "modified": "2026-12-11T09:48:48Z",
+    "modified": "2026-12-11T22:40:29Z",
     "entries": [
         {
             "id": "monthly-deaths-northern-ireland-november-2026",
@@ -2170,6 +2170,17 @@
             "status": "confirmed"
         },
         {
+            "id": "northern-ireland-lac-municipal-waste-statistics-oct-dec-2026",
+            "title": "Northern Ireland LAC municipal waste statistics - Oct-Dec 2026",
+            "summary": "Northern Ireland local authority collected municipal waste management statistics report - October - December 2026",
+            "release_date": "2027-04-22T09:30:00Z",
+            "display_date": "22 April 2027 9:30am (provisional)",
+            "updated": "2026-12-08T11:42:38Z",
+            "org": "DAERA",
+            "type": "AOS",
+            "status": "provisional"
+        },
+        {
             "id": "complaints-received-by-the-police-ombudsman-for-northern-ireland-quarter-4-202627",
             "title": "Complaints received by the Police Ombudsman for Northern Ireland, Quarter 4 2026/27",
             "summary": "This quarterly bulletin presents the most recent statistics on the number of complaints and allegations received by the Police Ombudsman",
@@ -2289,6 +2300,17 @@
             "org": "DfC",
             "type": "OS",
             "status": "confirmed"
+        },
+        {
+            "id": "northern-ireland-environmental-statistics-report-2027",
+            "title": "Northern Ireland Environmental Statistics Report 2027",
+            "summary": "This publication reports on a range of environmental indicators for Northern Ireland and provides links to government strategies.",
+            "release_date": "2027-05-27T09:30:00Z",
+            "display_date": "27 May 2027 9:30am (provisional)",
+            "updated": "2026-12-09T15:00:49Z",
+            "org": "DAERA",
+            "type": "AOS",
+            "status": "provisional"
         },
         {
             "id": "nicts-quarterly-provisional-figures-january-to-march-2027",
@@ -2423,6 +2445,17 @@
             "status": "confirmed"
         },
         {
+            "id": "northern-ireland-lac-municipal-waste-statistics-jan-mar-2027",
+            "title": "Northern Ireland LAC municipal waste statistics - Jan-Mar 2027",
+            "summary": "Northern Ireland local authority collected municipal waste management statistics report - January to March 2027",
+            "release_date": "2027-07-29T09:30:00Z",
+            "display_date": "29 July 2027 9:30am (provisional)",
+            "updated": "2026-12-09T15:58:49Z",
+            "org": "DAERA",
+            "type": "AOS",
+            "status": "provisional"
+        },
+        {
             "id": "sickness-absence-in-the-northern-ireland-civil-service-202627",
             "title": "Sickness Absence in the Northern Ireland Civil Service 2026/27",
             "summary": "This report provides an analysis of sickness absence data for staff in the Northern Ireland Civil Service over the 2026/27 financial year.",
@@ -2487,6 +2520,17 @@
             "org": "NISRA",
             "type": "AOS",
             "status": "confirmed"
+        },
+        {
+            "id": "northern-ireland-carrier-bag-levy-statistics-202627",
+            "title": "Northern Ireland Carrier Bag Levy Statistics 2026/27",
+            "summary": "This publication reports on the number of carrier bags dispensed in the 2026/27 financial year under the Carrier Bag Levy in Northern Ireland.",
+            "release_date": "2027-08-19T09:30:00Z",
+            "display_date": "19 August 2027 9:30am (provisional)",
+            "updated": "2026-12-09T16:04:19Z",
+            "org": "DAERA",
+            "type": "OS",
+            "status": "provisional"
         },
         {
             "id": "northern-ireland-universal-credit-statistics-may-2027",
@@ -2643,6 +2687,17 @@
             "status": "confirmed"
         },
         {
+            "id": "northern-ireland-lac-municipal-waste-statistics-apr-jun-2027",
+            "title": "Northern Ireland LAC municipal waste statistics - Apr-Jun 2027",
+            "summary": "Northern Ireland local authority collected municipal waste management statistics report - Apr-Jun 2027",
+            "release_date": "2027-10-21T09:30:00Z",
+            "display_date": "21 October 2027 9:30am (provisional)",
+            "updated": "2026-12-09T16:09:08Z",
+            "org": "DAERA",
+            "type": "AOS",
+            "status": "provisional"
+        },
+        {
             "id": "ni-labour-market-statistics-november-2027",
             "title": "NI Labour Market statistics: November 2027",
             "summary": "The NI Labour Market report includes latest statistics on employment, unemployment, inactivity, employees, jobseekers, vacancies, redundancies and earnings.",
@@ -2674,6 +2729,17 @@
             "org": "DfC",
             "type": "AOS",
             "status": "confirmed"
+        },
+        {
+            "id": "northern-ireland-lac-municipal-waste-management-statistics-202627-annual-report",
+            "title": "Northern Ireland LAC municipal waste management statistics 2026/27 annual report",
+            "summary": "Northern Ireland local authority collected municipal waste management statistics 2026/27 annual report",
+            "release_date": "2027-11-25T09:30:00Z",
+            "display_date": "25 November 2027 9:30am (provisional)",
+            "updated": "2026-12-09T16:14:01Z",
+            "org": "DAERA",
+            "type": "AOS",
+            "status": "provisional"
         },
         {
             "id": "nicts-quarterly-provisional-figures-july-to-september-2027",
