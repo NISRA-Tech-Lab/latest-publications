@@ -5,7 +5,7 @@ upcoming_research <- read.csv("upcoming-research.csv") %>%
       TRUE ~ url
       ),
       include = case_when(
-        status == "confirmed" & ymd_hms(release_date) > now() ~ FALSE,
+        status == "confirmed" & ymd_hms(release_date) < now() ~ FALSE,
         TRUE ~ TRUE
         )
     ) %>%
