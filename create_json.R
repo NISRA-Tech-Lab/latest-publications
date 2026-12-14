@@ -41,10 +41,12 @@ library(textutils)
 library(stringr)
 
 # List that will be converted to json at the end
-output_list <- list(name = "nisra release calendar",
-                    modified = format(Sys.time(), format = "%Y-%m-%dT%H:%M:%SZ"),
-                    entries = c(),
-                    cancelled = c())
+output_list <- list(
+  name = "nisra release calendar",
+  modified = format(Sys.time(), format = "%Y-%m-%dT%H:%M:%SZ"),
+  entries = c(),
+  cancelled = c()
+)
 
 source("lookups/org_names.R")
 source("lookups/release_types.R")

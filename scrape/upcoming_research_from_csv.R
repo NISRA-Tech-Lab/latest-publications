@@ -1,6 +1,15 @@
 upcoming_research <- read.csv("upcoming-research.csv") %>% 
-  mutate(url = case_when(url == "" ~ NA,
-                         TRUE ~ url))
+  mutate(
+    url = case_when(
+      url == "" ~ NA,
+      TRUE ~ url
+      ),
+      include = case_when(
+        status == "confirmed" & ymd_hms(release_date) > now() ~ FALSE,
+        TRUE ~ TRUE
+        )
+    ) %>%
+  filter(include)
 
 if (nrow(upcoming_research) > 0) {
 

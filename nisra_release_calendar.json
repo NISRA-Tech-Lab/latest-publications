@@ -1,6 +1,6 @@
 {
     "name": "nisra release calendar",
-    "modified": "2026-12-14T10:17:13Z",
+    "modified": "2026-12-14T10:33:28Z",
     "entries": [
         {
             "id": "monthly-deaths-northern-ireland-november-2026",
@@ -1545,7 +1545,7 @@
         {
             "id": "motoring-offences-statistics-in-northern-ireland-to-30-november-2026",
             "title": "Motoring offences statistics in Northern Ireland to 30 November 2026",
-            "summary": "Monthly update of statistics relating to Motoring Offences in Northern Ireland.\n\nFurther Information: The next motoring offences monthly report, to 31st October 2026, was originally planned to be published in December 2026. However, due to resource constraints leading up to the holiday period, as well as reduced data quality as a result of the significantly earlier than usual publication date the October 2026 figures will be released along with the statistics to 30th November 2026, on 28th January 2027.",
+            "summary": "Monthly update of statistics relating to Motoring Offences in Northern Ireland.\r\n\r\nFurther Information: The next motoring offences monthly report, to 31st October 2026, was originally planned to be published in December 2026. However, due to resource constraints leading up to the holiday period, as well as reduced data quality as a result of the significantly earlier than usual publication date the October 2026 figures will be released along with the statistics to 30th November 2026, on 28th January 2027.",
             "release_date": "2027-01-28T09:30:00Z",
             "display_date": "28 January 2027 9:30am (confirmed)",
             "updated": "2026-12-02T12:23:24Z",
@@ -2872,6 +2872,28 @@
             "org": "NISRA",
             "updated": "2025-05-16T00:00:00Z",
             "type": "R"
+        },
+        {
+            "id": "comparison-of-northern-ireland-statistical-population-dataset-with-official-midyear-estimates-20162025",
+            "title": "Comparison of Northern Ireland Statistical Population Dataset with Official Mid-Year Estimates, 2016–2025",
+            "summary": "This publication provides estimates from the Northern Ireland Statistical Population Dataset (SPD) by age, sex, and sub-Northern Ireland geography, and compares these estimates with the official Mid-Year Population Estimates (MYEs).",
+            "release_date": "2027-01-31T09:30:00Z",
+            "display_date": "January 2027 (provisional)",
+            "updated": "2026-12-04T13:45:16Z",
+            "org": "NISRA",
+            "type": "R",
+            "status": "provisional"
+        },
+        {
+            "id": "geographic-variation-in-suicide-mortality-in-northern-ireland-20152025",
+            "title": "Geographic variation in suicide mortality in Northern Ireland 2015-2025",
+            "summary": "This analysis examines geographic variation in suicide mortality across Northern Ireland between 2015 and 2025, and examines how differences between areas are associated with their health and socio-economic characteristics.",
+            "release_date": "2027-01-31T09:30:00Z",
+            "display_date": "January 2027 (provisional)",
+            "updated": "2026-12-09T10:11:19Z",
+            "org": "NISRA",
+            "type": "R",
+            "status": "provisional"
         }
     ],
     "cancelled": [
