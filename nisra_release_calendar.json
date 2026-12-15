@@ -1,7 +1,29 @@
 {
     "name": "nisra release calendar",
-    "modified": "2026-12-15T00:11:50Z",
+    "modified": "2026-12-15T09:38:50Z",
     "entries": [
+        {
+            "id": "ni-labour-market-statistics-december-2026",
+            "title": "NI Labour Market statistics: December 2026",
+            "summary": "The NI Labour Market report includes latest statistics on employment, unemployment, inactivity, employees, jobseekers, vacancies, redundancies and earnings.",
+            "url": "https://www.nisra.gov.uk/statistics/labour-market-and-social-welfare/labour-market-overview",
+            "release_date": "2026-12-15T07:00:00Z",
+            "display_date": "15 December 2026",
+            "org": "NISRA",
+            "updated": "2026-12-15T07:00:03Z",
+            "type": "AOS"
+        },
+        {
+            "id": "quarterly-employment-survey-september-2026",
+            "title": "Quarterly Employment Survey: September 2026",
+            "summary": "The release provides short-term employee jobs estimates for NI on a quarterly basis.",
+            "url": "https://www.nisra.gov.uk/statistics/labour-market-and-social-welfare/quarterly-employment-survey",
+            "release_date": "2026-12-15T07:00:00Z",
+            "display_date": "15 December 2026",
+            "org": "NISRA",
+            "updated": "2026-12-15T07:00:03Z",
+            "type": "AOS"
+        },
         {
             "id": "monthly-deaths-northern-ireland-november-2026",
             "title": "Monthly Deaths (Northern Ireland): November 2026",
@@ -1081,47 +1103,14 @@
             "type": "OS"
         },
         {
-            "id": "drug-seizures-and-arrests-in-northern-ireland-period-ending-30-september-2026",
-            "title": "Drug seizures and arrests in Northern Ireland, period ending 30 September 2026",
-            "summary": "Quarterly update of class A, B and C drug seizure incidents and arrests by PSNI.",
-            "url": "https://www.psni.police.uk/official-statistics/drug-seizure-statistics",
-            "release_date": "2026-10-30T07:00:00Z",
-            "display_date": "30 October 2026",
-            "org": "PSNI",
-            "updated": "2026-10-30T09:30:01Z",
-            "type": "OS"
-        },
-        {
-            "id": "police-recorded-injury-road-traffic-collisions-and-casualties-northern-ireland-monthly-report-to-31-august-2026",
-            "title": "Police recorded injury road traffic collisions and casualties Northern Ireland monthly report to 31 August 2026",
-            "summary": "Monthly statistics update relating to injury road traffic collisions reported to Police.",
-            "url": "https://www.psni.police.uk/about-us/our-publications-and-reports/official-statistics/road-traffic-collision-statistics",
-            "release_date": "2026-10-30T07:00:00Z",
-            "display_date": "30 October 2026",
-            "org": "PSNI",
-            "updated": "2026-10-30T09:30:01Z",
-            "type": "AOS"
-        },
-        {
-            "id": "ni-labour-market-statistics-december-2026",
-            "title": "NI Labour Market statistics: December 2026",
-            "summary": "The NI Labour Market report includes latest statistics on employment, unemployment, inactivity, employees, jobseekers, vacancies, redundancies and earnings.",
-            "release_date": "2026-12-15T07:00:00Z",
-            "display_date": "15 December 2026 7:00am (confirmed)",
-            "updated": "2026-10-23T12:35:49Z",
-            "org": "NISRA",
-            "type": "AOS",
-            "status": "confirmed"
-        },
-        {
-            "id": "quarterly-employment-survey-september-2026",
-            "title": "Quarterly Employment Survey: September 2026",
-            "summary": "The release provides short-term employee jobs estimates for NI on a quarterly basis, which are also used by the Office for National Statistics (ONS) to feed into the calculation of the quarterly workforce jobs estimates for the UK as a whole.",
-            "release_date": "2026-12-15T07:00:00Z",
-            "display_date": "15 December 2026 7:00am (confirmed)",
-            "updated": "2025-10-03T08:38:19Z",
-            "org": "NISRA",
-            "type": "AOS",
+            "id": "youth-engagement-statistics-for-northern-ireland-april-2025-to-march-2026",
+            "title": "Youth Engagement Statistics for Northern Ireland April 2025 to March 2026",
+            "summary": "Report presenting data on outcomes in relation to the Youth Engagement process, for young people coming into contact with the criminal justice system in Northern Ireland for the period 1 April 2025 to 31 March 2026, including an overview of the time taken for a case to be completed through the Youth Engagement process.",
+            "release_date": "2026-12-16T09:30:00Z",
+            "display_date": "16 December 2026 9:30am (confirmed)",
+            "updated": "2026-12-15T09:21:18Z",
+            "org": "DoJ",
+            "type": "OS",
             "status": "confirmed"
         },
         {
@@ -1132,17 +1121,6 @@
             "display_date": "16 December 2026 9:30am (confirmed)",
             "updated": "2026-12-14T09:23:33Z",
             "org": "DoH",
-            "type": "OS",
-            "status": "confirmed"
-        },
-        {
-            "id": "youth-engagement-statistics-for-northern-ireland-april-2025-to-march-2026",
-            "title": "Youth Engagement Statistics for Northern Ireland April 2025 to March 2026",
-            "summary": "Report presenting data on outcomes in relation to the Youth Engagement process, for young people coming into contact with the criminal justice system in Northern Ireland for the period 1 April 2025 to 31 March 2026, including an overview of the time taken for a case to be completed through the Youth Engagement process.",
-            "release_date": "2026-12-16T09:30:00Z",
-            "display_date": "16 December 2026 9:30am (confirmed)",
-            "updated": "2026-11-30T10:10:14Z",
-            "org": "DoJ",
             "type": "OS",
             "status": "confirmed"
         },
