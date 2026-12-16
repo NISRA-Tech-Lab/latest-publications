@@ -1,6 +1,6 @@
 {
     "name": "nisra release calendar",
-    "modified": "2026-12-15T12:55:32Z",
+    "modified": "2026-12-16T01:44:48Z",
     "entries": [
         {
             "id": "ni-labour-market-statistics-december-2026",
@@ -1451,6 +1451,17 @@
             "display_date": "19 January 2027 9:30am (confirmed)",
             "updated": "2026-12-10T10:46:52Z",
             "org": "DAERA",
+            "type": "OS",
+            "status": "confirmed"
+        },
+        {
+            "id": "school-meals-in-northern-ireland-202526",
+            "title": "School Meals in Northern Ireland 2025/26",
+            "summary": "The information includes data on uptake of school meals and entitlement of free school meals.",
+            "release_date": "2027-01-21T09:30:00Z",
+            "display_date": "21 January 2027 9:30am (confirmed)",
+            "updated": "2026-12-15T15:52:08Z",
+            "org": "DE",
             "type": "OS",
             "status": "confirmed"
         },
