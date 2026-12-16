@@ -1,6 +1,6 @@
 {
     "name": "nisra release calendar",
-    "modified": "2026-12-16T16:36:52Z",
+    "modified": "2026-12-16T18:58:37Z",
     "entries": [
         {
             "id": "pension-credit-estimates-of-benefit-take-up-202324",
@@ -1452,6 +1452,17 @@
             "updated": "2026-10-12T15:01:19Z",
             "org": "NISRA",
             "type": "AOS",
+            "status": "confirmed"
+        },
+        {
+            "id": "attendance-at-grant-aided-primary-post-primary-and-special-schools-in-northern-ireland-202526",
+            "title": "Attendance at grant aided primary, post primary and special schools in Northern Ireland 2025/26",
+            "summary": "The purpose of this statistical bulletin is to present final attendance figures for schools for the 2025/26 academic year. It includes information on the rates of absence, type of absence and reason for absence.",
+            "release_date": "2027-01-28T09:30:00Z",
+            "display_date": "28 January 2027 9:30am (confirmed)",
+            "updated": "2026-12-16T16:52:33Z",
+            "org": "DE",
+            "type": "OS",
             "status": "confirmed"
         },
         {
