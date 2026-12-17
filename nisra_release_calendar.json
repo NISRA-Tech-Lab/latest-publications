@@ -1,7 +1,73 @@
 {
     "name": "nisra release calendar",
-    "modified": "2026-12-16T19:04:03Z",
+    "modified": "2026-12-17T09:39:01Z",
     "entries": [
+        {
+            "id": "2025-mid-year-population-estimates-for-small-geographical-areas-within-northern-ireland",
+            "title": "2025 Mid-Year Population Estimates for Small Geographical Areas within Northern Ireland",
+            "summary": "2025 Mid-Year Population Estimates for Small Geographical Areas within Northern Ireland",
+            "url": "https://www.nisra.gov.uk/publications/2025-mid-year-population-estimates-small-geographical-areas-within-northern-ireland",
+            "release_date": "2026-12-17T07:00:00Z",
+            "display_date": "17 December 2026",
+            "org": "NISRA",
+            "updated": "2026-12-17T09:30:06Z",
+            "type": "AOS"
+        },
+        {
+            "id": "deaths-of-homeless-people-in-northern-ireland-2025",
+            "title": "Deaths of Homeless People in Northern Ireland, 2025",
+            "summary": "Report and tables detailing the number of deaths of homeless people in Northern Ireland in 2025",
+            "url": "https://www.nisra.gov.uk/statistics/death-statistics/deaths-homeless-people",
+            "release_date": "2026-12-17T07:00:00Z",
+            "display_date": "17 December 2026",
+            "org": "NISRA",
+            "updated": "2026-12-17T09:30:04Z",
+            "type": "OS"
+        },
+        {
+            "id": "police-recorded-crime-in-northern-ireland-period-ending-30-november-2026",
+            "title": "Police recorded crime in Northern Ireland, period ending 30 November 2026",
+            "summary": "Monthly update of PSNI recorded crime statistics.",
+            "url": "https://www.psni.police.uk/about-us/our-publications-and-reports/official-statistics/police-recorded-crime-statistics",
+            "release_date": "2026-12-17T07:00:00Z",
+            "display_date": "17 December 2026",
+            "org": "PSNI",
+            "updated": "2026-12-17T09:30:02Z",
+            "type": "AOS"
+        },
+        {
+            "id": "anti-social-behaviour-incidents-in-northern-ireland-period-ending-30-november-2026",
+            "title": "Anti-social behaviour incidents in Northern Ireland, period ending 30 November 2026",
+            "summary": "Monthly update of PSNI anti-social behaviour statistics.",
+            "url": "https://www.psni.police.uk/about-us/our-publications-and-reports/official-statistics/anti-social-behaviour-statistics",
+            "release_date": "2026-12-17T07:00:00Z",
+            "display_date": "17 December 2026",
+            "org": "PSNI",
+            "updated": "2026-12-17T09:30:02Z",
+            "type": "OS"
+        },
+        {
+            "id": "northern-ireland-index-of-services-quarter-3-2026",
+            "title": "Northern Ireland Index of Services: Quarter 3 2026",
+            "summary": "Quarterly index of the Northern Ireland private sector services output.",
+            "url": "https://www.nisra.gov.uk/statistics/economic-output-statistics/index-services",
+            "release_date": "2026-12-17T07:00:00Z",
+            "display_date": "17 December 2026",
+            "org": "NISRA",
+            "updated": "2026-12-17T09:30:02Z",
+            "type": "AOS"
+        },
+        {
+            "id": "northern-ireland-index-of-production-quarter-3-2026",
+            "title": "Northern Ireland Index of Production: Quarter 3 2026",
+            "summary": "Quarterly Index of the Northern Ireland private sector production output.",
+            "url": "https://www.nisra.gov.uk/statistics/economic-output-statistics/index-production",
+            "release_date": "2026-12-17T07:00:00Z",
+            "display_date": "17 December 2026",
+            "org": "NISRA",
+            "updated": "2026-12-17T09:30:01Z",
+            "type": "AOS"
+        },
         {
             "id": "pension-credit-estimates-of-benefit-take-up-202324",
             "title": "Pension Credit: Estimates of benefit take-up - 2023/24",
@@ -1035,138 +1101,6 @@
             "org": "NISRA",
             "updated": "2026-11-11T09:30:00Z",
             "type": "OS"
-        },
-        {
-            "id": "deaths-registered-in-northern-ireland-week-ending-30-october-2026",
-            "title": "Deaths Registered in Northern Ireland - Week ending 30 October 2026",
-            "summary": "Tables showing deaths registered in Northern Ireland in 2026, up to and including 30 October 2026.",
-            "url": "https://www.nisra.gov.uk/statistics/death-statistics/weekly-death-registrations-northern-ireland",
-            "release_date": "2026-11-06T07:00:00Z",
-            "display_date": "6 November 2026",
-            "org": "NISRA",
-            "updated": "2026-11-06T09:30:05Z",
-            "type": "AOS"
-        },
-        {
-            "id": "security-situation-statistics-for-northern-ireland-period-ending-31-october-2026",
-            "title": "Security Situation Statistics for Northern Ireland, period ending 31 October 2026",
-            "summary": "Monthly update of statistics relating to the security situation in Northern Ireland.",
-            "url": "https://www.psni.police.uk/official-statistics/security-situation-statistics",
-            "release_date": "2026-11-06T07:00:00Z",
-            "display_date": "6 November 2026",
-            "org": "PSNI",
-            "updated": "2026-11-06T09:30:05Z",
-            "type": "AOS"
-        },
-        {
-            "id": "general-ophthalmic-services-statistics-for-ni-quarter-2-202627",
-            "title": "General Ophthalmic Services Statistics for NI, Quarter 2 2026/27",
-            "summary": "This report presents activity and payment statistics related to Northern Ireland General Ophthalmic Services for quarter 2 of 2026/27.",
-            "url": "https://datavis.nisra.gov.uk/bso/fps-gos-quarterly-report-q2-26-27.html",
-            "release_date": "2026-11-05T07:00:00Z",
-            "display_date": "5 November 2026",
-            "org": "BSO",
-            "updated": "2026-11-05T09:30:12Z",
-            "type": "AOS"
-        },
-        {
-            "id": "northern-ireland-tourism-statistics-quarter-2-2026",
-            "title": "Northern Ireland Tourism Statistics, Quarter 2 2026",
-            "summary": "Compendium of tourism statistics relating to Northern Ireland up to Quarter 2 2026.",
-            "url": "https://www.nisra.gov.uk/publications/quarterly-tourism-statistics-publications",
-            "release_date": "2026-11-05T07:00:00Z",
-            "display_date": "5 November 2026",
-            "org": "NISRA",
-            "updated": "2026-11-05T09:30:04Z",
-            "type": "AOS"
-        },
-        {
-            "id": "walking-and-cycling-in-northern-ireland-202526",
-            "title": "Walking and Cycling in Northern Ireland 2025/26",
-            "summary": "This report presents findings from the 2025/26 Continuous Household Survey in relation to public attitudes to walking and cycling in Northern Ireland.",
-            "url": "https://www.infrastructure-ni.gov.uk/articles/walking-and-cycling-research",
-            "release_date": "2026-11-05T07:00:00Z",
-            "display_date": "5 November 2026",
-            "org": "DfI",
-            "updated": "2026-11-05T09:30:04Z",
-            "type": "OS"
-        },
-        {
-            "id": "monthly-occupancy-statistics-september-2026",
-            "title": "Monthly Occupancy Statistics, September 2026",
-            "summary": "The Hotel Occupancy Survey is an Accredited Official Statistics however the Small Service Accommodation Occupancy report is an Official Statistic.",
-            "url": "https://www.nisra.gov.uk/statistics/tourism/occupancy-surveys",
-            "release_date": "2026-11-05T07:00:00Z",
-            "display_date": "5 November 2026",
-            "org": "NISRA",
-            "updated": "2026-11-05T09:30:03Z",
-            "type": "AOS"
-        },
-        {
-            "id": "2025-mid-year-population-estimates-for-small-geographical-areas-within-northern-ireland",
-            "title": "2025 Mid-Year Population Estimates for Small Geographical Areas within Northern Ireland",
-            "summary": "2025 Mid-Year Population Estimates for Small Geographical Areas within Northern Ireland",
-            "release_date": "2026-12-17T09:30:00Z",
-            "display_date": "17 December 2026 9:30am (confirmed)",
-            "updated": "2026-12-07T09:59:50Z",
-            "org": "NISRA",
-            "type": "AOS",
-            "status": "confirmed"
-        },
-        {
-            "id": "deaths-of-homeless-people-in-northern-ireland-2025",
-            "title": "Deaths of Homeless People in Northern Ireland, 2025",
-            "summary": "Tables detailing the number of deaths of homeless people in Northern Ireland in 2025",
-            "release_date": "2026-12-17T09:30:00Z",
-            "display_date": "17 December 2026 9:30am (confirmed)",
-            "updated": "2026-11-26T09:15:25Z",
-            "org": "NISRA",
-            "type": "OS",
-            "status": "confirmed"
-        },
-        {
-            "id": "police-recorded-crime-in-northern-ireland-period-ending-30-november-2026",
-            "title": "Police recorded crime in Northern Ireland, period ending 30 November 2026",
-            "summary": "Monthly update of PSNI recorded crime statistics.",
-            "release_date": "2026-12-17T09:30:00Z",
-            "display_date": "17 December 2026 9:30am (confirmed)",
-            "updated": "2026-08-10T15:09:17Z",
-            "org": "PSNI",
-            "type": "AOS",
-            "status": "confirmed"
-        },
-        {
-            "id": "anti-social-behaviour-incidents-in-northern-ireland-period-ending-30-november-2026",
-            "title": "Anti-social behaviour incidents in Northern Ireland, period ending 30 November 2026",
-            "summary": "Monthly update of PSNI anti-social behaviour statistics.",
-            "release_date": "2026-12-17T09:30:00Z",
-            "display_date": "17 December 2026 9:30am (confirmed)",
-            "updated": "2026-08-10T14:52:01Z",
-            "org": "PSNI",
-            "type": "OS",
-            "status": "confirmed"
-        },
-        {
-            "id": "northern-ireland-index-of-services-quarter-3-2026",
-            "title": "Northern Ireland Index of Services: Quarter 3 2026",
-            "summary": "Quarterly index of the Northern Ireland private sector services output. This release also includes the Northern Ireland Retail Sales Index, which is an Official Statistic in Development.",
-            "release_date": "2026-12-17T09:30:00Z",
-            "display_date": "17 December 2026 9:30am (confirmed)",
-            "updated": "2026-07-30T12:07:37Z",
-            "org": "NISRA",
-            "type": "AOS",
-            "status": "confirmed"
-        },
-        {
-            "id": "northern-ireland-index-of-production-quarter-3-2026",
-            "title": "Northern Ireland Index of Production: Quarter 3 2026",
-            "summary": "Quarterly Index of the Northern Ireland private sector production output.",
-            "release_date": "2026-12-17T09:30:00Z",
-            "display_date": "17 December 2026 9:30am (confirmed)",
-            "updated": "2025-09-25T16:04:31Z",
-            "org": "NISRA",
-            "type": "AOS",
-            "status": "confirmed"
         },
         {
             "id": "deaths-registered-in-northern-ireland-week-ending-11-december-2026",
