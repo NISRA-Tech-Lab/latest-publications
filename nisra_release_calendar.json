@@ -1,6 +1,6 @@
 {
     "name": "nisra release calendar",
-    "modified": "2026-12-17T15:17:54Z",
+    "modified": "2026-12-17T18:09:28Z",
     "entries": [
         {
             "id": "2025-mid-year-population-estimates-for-small-geographical-areas-within-northern-ireland",
@@ -1305,11 +1305,11 @@
             "title": "DVA Monthly Tests Conducted Statistics: December 2026",
             "summary": "A monthly publication providing statistics on vehicle, driver, and theory tests conducted by the Driver & Vehicle Agency (DVA) in Northern Ireland.",
             "release_date": "2027-01-15T09:30:00Z",
-            "display_date": "15 January 2027 9:30am (provisional)",
-            "updated": "2026-12-14T11:42:09Z",
+            "display_date": "15 January 2027 9:30am (confirmed)",
+            "updated": "2026-12-17T16:15:21Z",
             "org": "DfI",
             "type": "OS",
-            "status": "provisional"
+            "status": "confirmed"
         },
         {
             "id": "deaths-registered-in-northern-ireland-week-ending-8-january-2026",
@@ -1341,6 +1341,17 @@
             "display_date": "19 January 2027 9:30am (confirmed)",
             "updated": "2026-12-10T10:46:52Z",
             "org": "DAERA",
+            "type": "OS",
+            "status": "confirmed"
+        },
+        {
+            "id": "digital-skills-in-northern-ireland-2025-26",
+            "title": "Digital Skills in Northern Ireland 2025-26",
+            "summary": "Digital Skills in Northern Ireland examines the level of digital skills of people aged 16 and over in Northern Ireland.",
+            "release_date": "2027-01-21T09:30:00Z",
+            "display_date": "21 January 2027 9:30am (confirmed)",
+            "updated": "2026-12-17T15:29:34Z",
+            "org": "NISRA",
             "type": "OS",
             "status": "confirmed"
         },
@@ -1624,11 +1635,11 @@
             "title": "DVA Monthly Tests Conducted Statistics: January 2027",
             "summary": "A monthly publication providing statistics on vehicle, driver, and theory tests conducted by the Driver & Vehicle Agency (DVA) in Northern Ireland.",
             "release_date": "2027-02-12T09:30:00Z",
-            "display_date": "12 February 2027 9:30am (provisional)",
-            "updated": "2026-12-14T11:42:06Z",
+            "display_date": "12 February 2027 9:30am (confirmed)",
+            "updated": "2026-12-17T16:15:32Z",
             "org": "DfI",
             "type": "OS",
-            "status": "provisional"
+            "status": "confirmed"
         },
         {
             "id": "deaths-registered-in-northern-ireland-week-ending-5-february-2027",
@@ -1976,11 +1987,11 @@
             "title": "DVA Monthly Tests Conducted Statistics: February 2027",
             "summary": "A monthly publication providing statistics on vehicle, driver, and theory tests conducted by the Driver & Vehicle Agency (DVA) in Northern Ireland.",
             "release_date": "2027-03-12T09:30:00Z",
-            "display_date": "12 March 2027 9:30am (provisional)",
-            "updated": "2026-12-14T11:42:04Z",
+            "display_date": "12 March 2027 9:30am (confirmed)",
+            "updated": "2026-12-17T16:15:38Z",
             "org": "DfI",
             "type": "OS",
-            "status": "provisional"
+            "status": "confirmed"
         },
         {
             "id": "ni-labour-market-statistics-march-2027",
