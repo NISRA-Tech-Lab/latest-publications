@@ -1,6 +1,6 @@
 {
     "name": "nisra release calendar",
-    "modified": "2026-12-17T09:39:01Z",
+    "modified": "2026-12-17T12:05:25Z",
     "entries": [
         {
             "id": "2025-mid-year-population-estimates-for-small-geographical-areas-within-northern-ireland",
@@ -1860,6 +1860,17 @@
             "org": "NICTS",
             "type": "OS",
             "status": "confirmed"
+        },
+        {
+            "id": "northern-ireland-tourism-statistics-quarter-3-2026",
+            "title": "Northern Ireland Tourism Statistics, Quarter 3 2026",
+            "summary": "Compendium of tourism statistics relating to Northern Ireland up to Quarter 3 2026.",
+            "release_date": "2027-02-28T09:30:00Z",
+            "display_date": "January to February 2027 (provisional)",
+            "updated": "2026-12-17T10:11:35Z",
+            "org": "NISRA",
+            "type": "AOS",
+            "status": "provisional"
         },
         {
             "id": "statistics-from-the-northern-ireland-substance-misuse-database-202526-official-statistics-in-development",
