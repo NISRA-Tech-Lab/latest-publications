@@ -1,6 +1,6 @@
 {
     "name": "nisra release calendar",
-    "modified": "2026-12-18T09:39:09Z",
+    "modified": "2026-12-18T11:46:50Z",
     "entries": [
         {
             "id": "deaths-registered-in-northern-ireland-week-ending-11-december-2026",
@@ -1741,6 +1741,17 @@
             "status": "confirmed"
         },
         {
+            "id": "key-rural-issues-2026",
+            "title": "Rural Insights 2026",
+            "summary": "This publication aims to provide evidence to inform the future direction of rural policy in NI, to underpin the Rural Needs Act (2016) and to support equitable treatment of rural communities in policies and programmes across government.",
+            "release_date": "2027-02-25T09:30:00Z",
+            "display_date": "25 February 2027 9:30am (provisional)",
+            "updated": "2026-12-18T10:29:51Z",
+            "org": "DAERA",
+            "type": "OS",
+            "status": "provisional"
+        },
+        {
             "id": "hate-incidents-and-crimes-in-northern-ireland-period-ending-31-december-2026",
             "title": "Hate incidents and crimes in Northern Ireland, period ending 31 December 2026",
             "summary": "Quarterly update of incidents and crimes with a hate motivation reported to PSNI.",
@@ -1805,17 +1816,6 @@
             "org": "DoH",
             "type": "AOS",
             "status": "confirmed"
-        },
-        {
-            "id": "key-rural-issues-2026",
-            "title": "Key Rural Issues 2026",
-            "summary": "This publication aims to provide evidence to inform the future direction of rural policy in NI, to underpin the Rural Needs Act (2016) and to support equitable treatment of rural communities in policies and programmes across government.",
-            "release_date": "2027-02-25T09:30:00Z",
-            "display_date": "25 February 2027 9:30am (provisional)",
-            "updated": "2026-11-02T16:16:17Z",
-            "org": "DAERA",
-            "type": "OS",
-            "status": "provisional"
         },
         {
             "id": "northern-ireland-courts-and-tribunals-service-quarterly-provisional-figures-october-to-december-2026",
