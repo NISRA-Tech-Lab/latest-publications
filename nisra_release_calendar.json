@@ -1,7 +1,29 @@
 {
     "name": "nisra release calendar",
-    "modified": "2026-12-17T20:43:07Z",
+    "modified": "2026-12-18T09:39:09Z",
     "entries": [
+        {
+            "id": "deaths-registered-in-northern-ireland-week-ending-11-december-2026",
+            "title": "Deaths Registered in Northern Ireland - Week ending 11 December 2026",
+            "summary": "Tables showing deaths registered in Northern Ireland in 2026, up to and including 11 December 2026.",
+            "url": "https://www.nisra.gov.uk/publications/weekly-death-registrations-northern-ireland-2026",
+            "release_date": "2026-12-18T07:00:00Z",
+            "display_date": "18 December 2026",
+            "org": "NISRA",
+            "updated": "2026-12-18T09:30:01Z",
+            "type": "AOS"
+        },
+        {
+            "id": "dfi-driver-vehicle-operator-enforcement-statistics-2026-27-q2",
+            "title": "DfI Driver, Vehicle, Operator & Enforcement Statistics-2026-27-Q2",
+            "summary": "This is a quarterly release of information on the testing, licensing and enforcement/compliance activities of the Driver and Vehicle Agency in Northern Ireland.",
+            "url": "https://www.infrastructure-ni.gov.uk/publications/dfi-driver-vehicle-operator-and-enforcement-statistics-2026-27-quarter-two",
+            "release_date": "2026-12-18T07:00:00Z",
+            "display_date": "18 December 2026",
+            "org": "DfI",
+            "updated": "2026-12-18T09:30:01Z",
+            "type": "AOS"
+        },
         {
             "id": "2025-mid-year-population-estimates-for-small-geographical-areas-within-northern-ireland",
             "title": "2025 Mid-Year Population Estimates for Small Geographical Areas within Northern Ireland",
@@ -1079,50 +1101,6 @@
             "org": "TEO",
             "updated": "2026-11-11T09:30:00Z",
             "type": "OS"
-        },
-        {
-            "id": "monthly-deaths-northern-ireland-october-2026",
-            "title": "Monthly Deaths (Northern Ireland): October 2026",
-            "summary": "Monthly Deaths (Northern Ireland): October 2026",
-            "url": "https://www.nisra.gov.uk/publications/monthly-deaths",
-            "release_date": "2026-11-11T07:00:00Z",
-            "display_date": "11 November 2026",
-            "org": "NISRA",
-            "updated": "2026-11-11T09:30:00Z",
-            "type": "AOS"
-        },
-        {
-            "id": "monthly-civil-partnerships-northern-ireland-october-2026",
-            "title": "Monthly Civil Partnerships (Northern Ireland): October 2026",
-            "summary": "Monthly Civil Partnerships (Northern Ireland): October 2026",
-            "url": "https://www.nisra.gov.uk/publications/monthly-civil-partnerships",
-            "release_date": "2026-11-11T07:00:00Z",
-            "display_date": "11 November 2026",
-            "org": "NISRA",
-            "updated": "2026-11-11T09:30:00Z",
-            "type": "OS"
-        },
-        {
-            "id": "deaths-registered-in-northern-ireland-week-ending-11-december-2026",
-            "title": "Deaths Registered in Northern Ireland - Week ending 11 December 2026",
-            "summary": "Tables showing deaths registered in Northern Ireland in 2026, up to and including 11 December 2026.",
-            "release_date": "2026-12-18T09:30:00Z",
-            "display_date": "18 December 2026 9:30am (confirmed)",
-            "updated": "2026-10-12T14:22:04Z",
-            "org": "NISRA",
-            "type": "AOS",
-            "status": "confirmed"
-        },
-        {
-            "id": "dfi-driver-vehicle-operator-and-enforcement-statistics-2026-27-quarter-2",
-            "title": "DfI Driver, Vehicle, Operator & Enforcement Statistics-2026-27-Q2",
-            "summary": "This is a quarterly release of information on the testing, licensing and enforcement/compliance activities of the Driver and Vehicle Agency in Northern Ireland.",
-            "release_date": "2026-12-18T09:30:00Z",
-            "display_date": "18 December 2026 9:30am (confirmed)",
-            "updated": "2026-09-24T16:53:40Z",
-            "org": "DfI",
-            "type": "AOS",
-            "status": "confirmed"
         },
         {
             "id": "working-and-workless-households-in-northern-ireland-july-to-september-2026",
