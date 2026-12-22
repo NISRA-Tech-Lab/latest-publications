@@ -1,7 +1,18 @@
 {
     "name": "nisra release calendar",
-    "modified": "2026-12-21T18:04:24Z",
+    "modified": "2026-12-22T09:38:47Z",
     "entries": [
+        {
+            "id": "working-and-workless-households-in-northern-ireland-july-to-september-2026",
+            "title": "Working and workless households in Northern Ireland: July to September 2026",
+            "summary": "Information about households and the adults and children living in them by their economic activity status in Northern Ireland.",
+            "url": "https://www.nisra.gov.uk/statistics/labour-market-and-social-welfare/labour-force-survey",
+            "release_date": "2026-12-22T07:00:00Z",
+            "display_date": "22 December 2026",
+            "org": "NISRA",
+            "updated": "2026-12-22T09:30:05Z",
+            "type": "AOS"
+        },
         {
             "id": "deaths-registered-in-northern-ireland-week-ending-11-december-2026",
             "title": "Deaths Registered in Northern Ireland - Week ending 11 December 2026",
@@ -1092,28 +1103,6 @@
             "type": "OS"
         },
         {
-            "id": "a-respect-index-for-northern-ireland-as-measured-by-the-everyday-discrimination-scale-2016-2025",
-            "title": "A Respect Index for Northern Ireland (as measured by the Everyday Discrimination Scale): 2016 - 2025",
-            "summary": "The respect index measures perception of discrimination experienced by individuals in their daily lives",
-            "url": "https://www.executiveoffice-ni.gov.uk/topics/respect-index",
-            "release_date": "2026-11-11T07:00:00Z",
-            "display_date": "11 November 2026",
-            "org": "TEO",
-            "updated": "2026-11-11T09:30:00Z",
-            "type": "OS"
-        },
-        {
-            "id": "working-and-workless-households-in-northern-ireland-july-to-september-2026",
-            "title": "Working and workless households in Northern Ireland: July to September 2026",
-            "summary": "Information about households and the adults and children living in them by their economic activity status in Northern Ireland.",
-            "release_date": "2026-12-22T09:30:00Z",
-            "display_date": "22 December 2026 9:30am (confirmed)",
-            "updated": "2026-09-18T10:32:30Z",
-            "org": "NISRA",
-            "type": "AOS",
-            "status": "confirmed"
-        },
-        {
             "id": "police-recorded-injury-road-traffic-collisions-and-casualties-northern-ireland-monthly-report-to-31-october-2026",
             "title": "Police recorded injury road traffic collisions and casualties Northern Ireland monthly report to 31 October 2026",
             "summary": "Monthly statistics update relating to injury road traffic collisions reported to Police.",
@@ -1334,6 +1323,17 @@
             "status": "confirmed"
         },
         {
+            "id": "northern-ireland-planning-statistics-july-to-september-2026",
+            "title": "Northern Ireland planning statistics: July to September 2026",
+            "summary": "Provisional quarterly results for the second quarter of 2026/27. Northern Ireland planning volumes and processing performance data.",
+            "release_date": "2027-01-21T09:30:00Z",
+            "display_date": "21 January 2027 9:30am (confirmed)",
+            "updated": "2026-12-22T09:20:32Z",
+            "org": "DfI",
+            "type": "AOS",
+            "status": "confirmed"
+        },
+        {
             "id": "digital-skills-in-northern-ireland-2025-26",
             "title": "Digital Skills in Northern Ireland 2025-26",
             "summary": "Digital Skills in Northern Ireland examines the level of digital skills of people aged 16 and over in Northern Ireland.",
@@ -1354,17 +1354,6 @@
             "org": "DE",
             "type": "OS",
             "status": "confirmed"
-        },
-        {
-            "id": "northern-ireland-planning-statistics-july-to-september-2026",
-            "title": "Northern Ireland planning statistics: July to September 2026",
-            "summary": "Provisional quarterly results for the second quarter of 2026/27. Northern Ireland planning volumes and processing performance data.",
-            "release_date": "2027-01-21T09:30:00Z",
-            "display_date": "21 January 2027 9:30am (provisional)",
-            "updated": "2026-11-17T07:59:14Z",
-            "org": "DfI",
-            "type": "AOS",
-            "status": "provisional"
         },
         {
             "id": "christmas-drinkdrug-drive-campaign-period-ending-1-january-2027",
